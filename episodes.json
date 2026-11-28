@@ -54,5 +54,12 @@
    "title": "VMwareに「緊急」4件を含む脆弱性23件、ソフトバンクがKubernetes認証を日本初取得",
    "seconds": 1112.2
   }
+ },
+ {
+  "date": "2026-11-29",
+  "ja": {
+   "title": "PAN-OSの悪用済み脆弱性Fragnesiaを修正、日経はKARTE経由で約540万件が漏えい",
+   "seconds": 1039.42
+  }
  }
 ]
