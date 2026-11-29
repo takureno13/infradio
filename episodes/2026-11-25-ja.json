@@ -403,7 +403,7 @@
   }
  ],
  "highlight": 1,
- "seconds": 946.08,
+ "seconds": 944.48,
  "lines_timed": [
   {
    "start": 0.0,
@@ -419,373 +419,373 @@
   },
   {
    "start": 11.7,
-   "end": 38.78,
+   "end": 38.3,
    "show": "ニュース4本：JAXA不正アクセス／Chrome 158の脆弱性／GLM-5.4／AMIのAIファクトリー拡大　学習：ハイパーバイザーの役割　英語：数字と単位の言い方",
    "part": "opening"
   },
   {
-   "start": 39.68,
-   "end": 52.84,
+   "start": 39.2,
+   "end": 52.36,
    "show": "JAXAの地球観測データ公開システムに不正アクセス、利用者2,000名の情報が漏えい",
    "part": "news"
   },
   {
-   "start": 53.19,
-   "end": 68.47,
+   "start": 52.71,
+   "end": 67.99,
    "show": "漏えい：利用者2,000名のアカウント名＋暗号化されたパスワード",
    "part": "news"
   },
   {
-   "start": 68.82,
-   "end": 94.5,
+   "start": 68.34,
+   "end": 94.62,
    "show": "11/18 10:20頃〜13:00頃 Webサーバーから探索とみられる通信／13:15頃 認証サーバーに不明なアカウント作成、スイッチへのログイン試行（失敗）",
    "part": "news"
   },
   {
-   "start": 94.85,
-   "end": 114.09,
+   "start": 94.97,
+   "end": 113.89,
    "show": "15:00過ぎ 不審な挙動を確認→16:30までにWebサーバー停止→19:30までにFTPサーバーも念のため停止",
    "part": "news"
   },
   {
-   "start": 114.44,
-   "end": 132.92,
+   "start": 114.24,
+   "end": 132.6,
    "show": "原因：Webアプリのコマンドインジェクション脆弱性 → バックドア設置、探索・情報窃取を試行",
    "part": "news"
   },
   {
-   "start": 133.27,
-   "end": 150.19,
+   "start": 132.95,
+   "end": 149.87,
    "show": "観測データは公開情報、アクセスの痕跡なし／停止中のため盗まれた情報での不正アクセスは不可",
    "part": "news"
   },
   {
-   "start": 150.54,
-   "end": 171.66,
+   "start": 150.22,
+   "end": 171.06,
    "show": "復旧：バックドア除去＋脆弱性修正＋全体点検が必要、見通し立たず（2023年にも不正アクセス）",
    "part": "news"
   },
   {
-   "start": 172.01,
-   "end": 184.29,
+   "start": 171.41,
+   "end": 183.69,
    "show": "注意：JAXAをかたる不審メール（JAXAがメールでパスワードを尋ねることはない）",
    "part": "news"
   },
   {
-   "start": 185.19,
-   "end": 197.15,
+   "start": 184.59,
+   "end": 196.55,
    "show": "Google Chrome 158に深刻度「Critical」の脆弱性、セキュリティアップデート公開",
    "part": "news"
   },
   {
-   "start": 197.5,
-   "end": 211.46,
+   "start": 196.9,
+   "end": 210.86,
    "show": "Chrome 158初のセキュリティ更新：修正1件、深刻度は4段階で最高の「Critical」",
    "part": "news"
   },
   {
-   "start": 211.81,
-   "end": 232.01,
+   "start": 211.21,
+   "end": 232.37,
    "show": "CVE-2026-134401：Improper input validation in Variations（CVSS 9.6と報道）",
    "part": "news"
   },
   {
-   "start": 232.36,
-   "end": 255.44,
+   "start": 232.72,
+   "end": 256.2,
    "show": "細工されたHTMLページ → サンドボックス外で任意のコード実行の恐れ",
    "part": "news"
   },
   {
-   "start": 255.79,
-   "end": 270.35,
+   "start": 256.55,
+   "end": 271.11,
    "show": "悪用は未報告／2026年8月28日にGoogle社内研究者が報告、詳細は非公開",
    "part": "news"
   },
   {
-   "start": 270.7,
-   "end": 285.82,
+   "start": 271.46,
+   "end": 286.58,
    "show": "Win/Mac v158.0.8127.88/.89、Linux v158.0.8127.88／Extended Stable v156.0.8078.114（Win/Mac）、Android 158.0.8127.92も修正済み",
    "part": "news"
   },
   {
-   "start": 286.17,
-   "end": 298.09,
+   "start": 286.93,
+   "end": 298.85,
    "show": "対応：更新＋再起動（chrome://settings/help から手動更新可）",
    "part": "news"
   },
   {
-   "start": 298.99,
-   "end": 318.51,
+   "start": 299.75,
+   "end": 319.27,
    "show": "Z.aiが「GLM-5.4」を発表、初の「Loop Transformer」採用フラッグシップ",
    "part": "news"
   },
   {
-   "start": 318.86,
-   "end": 334.18,
+   "start": 319.62,
+   "end": 334.94,
    "show": "Loop Transformer：一部の層を繰り返し実行 → パラメータを増やさず処理を深く",
    "part": "news"
   },
   {
-   "start": 334.53,
-   "end": 352.73,
+   "start": 335.29,
+   "end": 353.49,
    "show": "GLM-5ベースで28層を2回処理：約7,500億パラメータで2兆〜3兆級に匹敵",
    "part": "news"
   },
   {
-   "start": 353.08,
-   "end": 369.48,
+   "start": 353.84,
+   "end": 370.28,
    "show": "コンセプト「Generalized Coding」：動画制作・3Dモデリング・機械設計にも",
    "part": "news"
   },
   {
-   "start": 369.83,
-   "end": 390.99,
+   "start": 370.63,
+   "end": 392.11,
    "show": "最大100万トークン／最大200トークン/秒、ピーク時70〜80トークン/秒／課題：長い推論を繰り返す傾向",
    "part": "news"
   },
   {
-   "start": 391.34,
-   "end": 419.86,
+   "start": 392.46,
+   "end": 419.46,
    "show": "GLM Coding Plan・ZCode・Z.ai Chatで利用可（GLM-5.3比で同じ枠で1.5倍）／APIは今後、重みは安全性対策後に公開方針",
    "part": "news"
   },
   {
-   "start": 420.76,
-   "end": 436.84,
+   "start": 420.36,
+   "end": 436.44,
    "show": "AM Intelligence、NVIDIA Rubin GPU計20,000基の追加発注2件",
    "part": "news"
   },
   {
-   "start": 437.19,
-   "end": 452.43,
+   "start": 436.79,
+   "end": 452.03,
    "show": "NVIDIA Vera Rubin NVL72として導入／8月発表のハイデラバード向け9,000基に追加",
    "part": "news"
   },
   {
-   "start": 452.78,
-   "end": 480.66,
+   "start": 452.38,
+   "end": 479.98,
    "show": "追加：約70MW（マレーシア・インド、2027年Q2納入）／3件合計：約29,000基・約100MW",
    "part": "news"
   },
   {
-   "start": 481.01,
-   "end": 500.41,
+   "start": 480.33,
+   "end": 499.73,
    "show": "NVIDIA Vera Rubin＋高スループットのRDMA over Converged Ethernet（RoCE）＋高度なストレージ",
    "part": "news"
   },
   {
-   "start": 500.76,
-   "end": 514.88,
+   "start": 500.08,
+   "end": 514.2,
    "show": "高電力密度ラック＋全面液冷 → 同じ設置面積で後続世代のAIシリコンにも対応",
    "part": "news"
   },
   {
-   "start": 515.23,
-   "end": 542.99,
+   "start": 514.55,
+   "end": 541.63,
    "show": "15か月以内に300MW追加、60億ドル＋200億ドル超の投資／Greenko創業者らが設立、5GW規模の計画の一環",
    "part": "news"
   },
   {
-   "start": 543.89,
-   "end": 559.97,
+   "start": 542.53,
+   "end": 558.61,
    "show": "前回の復習：1台の物理サーバーを区切って複数に見せる＝仮想化",
    "part": "news"
   },
   {
-   "start": 560.32,
-   "end": 574.56,
+   "start": 558.96,
+   "end": 573.2,
    "show": "区切られた一つひとつ＝仮想マシン（VM）／今日：間仕切りの正体",
    "part": "news"
   },
   {
-   "start": 574.91,
-   "end": 599.35,
+   "start": 573.55,
+   "end": 599.07,
    "show": "たとえ：部屋を作り、机・電源・空調を配る「会議室の管理人」",
    "part": "news"
   },
   {
-   "start": 599.7,
-   "end": 612.58,
+   "start": 599.42,
+   "end": 612.3,
    "show": "管理人のもう1つの仕事：部屋同士をきちんと分ける",
    "part": "news"
   },
   {
-   "start": 612.93,
-   "end": 631.65,
+   "start": 612.65,
+   "end": 631.09,
    "show": "仕組み：管理人役のソフトウェアが仮想マシンを作り、資源を必要な分だけ配る",
    "part": "news"
   },
   {
-   "start": 632.0,
-   "end": 651.96,
+   "start": 631.44,
+   "end": 651.4,
    "show": "配る資源：計算する力・作業用の記憶・保存場所・通信の道",
    "part": "news"
   },
   {
-   "start": 652.31,
-   "end": 660.51,
+   "start": 651.75,
+   "end": 659.95,
    "show": "管理人役のソフトウェア＝ハイパーバイザー",
    "part": "news"
   },
   {
-   "start": 660.86,
-   "end": 681.14,
+   "start": 660.3,
+   "end": 680.3,
    "show": "土台の物理サーバー＝ホスト（仮想マシンを乗せる側）",
    "part": "news"
   },
   {
-   "start": 681.49,
-   "end": 691.65,
+   "start": 680.65,
+   "end": 690.81,
    "show": "ホスト（物理サーバー）→ ハイパーバイザー → 仮想マシン×複数",
    "part": "news"
   },
   {
-   "start": 692.0,
-   "end": 712.24,
+   "start": 691.16,
+   "end": 711.36,
    "show": "なぜ必要①：1台のホストで複数の仮想マシンを同時に動かせる（違うOSも）",
    "part": "news"
   },
   {
-   "start": 712.59,
-   "end": 732.55,
+   "start": 711.71,
+   "end": 731.55,
    "show": "なぜ必要②：仮想マシン同士を分ける → トラブルが隣に広がりにくい",
    "part": "news"
   },
   {
-   "start": 732.9,
-   "end": 743.5,
+   "start": 731.9,
+   "end": 742.5,
    "show": "仮想マシンはホストから切り離されている → 別のホストへ中断なく移動できる",
    "part": "news"
   },
   {
-   "start": 743.85,
-   "end": 758.01,
+   "start": 742.85,
+   "end": 757.01,
    "show": "注意：ハイパーバイザーが侵害されると、全仮想マシンに影響の恐れ",
    "part": "news"
   },
   {
-   "start": 758.36,
-   "end": 772.08,
+   "start": 757.36,
+   "end": 771.08,
    "show": "まとめ：ハイパーバイザー＝作る・配る・分ける管理人／ホスト＝土台の物理サーバー",
    "part": "news"
   },
   {
-   "start": 772.98,
-   "end": 787.06,
+   "start": 771.98,
+   "end": 786.06,
    "show": "場面：帯域・容量・作業時刻を数字と単位で伝える",
    "part": "news"
   },
   {
-   "start": 787.41,
-   "end": 789.07,
+   "start": 786.41,
+   "end": 788.07,
    "show": "It's 10 gigabits per second.（10ギガビット毎秒です）",
    "part": "news"
   },
   {
-   "start": 789.42,
-   "end": 806.7,
+   "start": 788.42,
+   "end": 805.7,
    "show": "10 ＋ gigabits ＋ per second（1秒あたり）",
    "part": "news"
   },
   {
-   "start": 807.05,
-   "end": 809.4,
+   "start": 806.05,
+   "end": 808.4,
    "show": "We need 500 gigabytes of storage.（500ギガバイトのストレージが必要です）",
    "part": "news"
   },
   {
-   "start": 809.75,
-   "end": 832.11,
+   "start": 808.75,
+   "end": 830.59,
    "show": "need ＋ 500 gigabytes ＋ of ＋ storage／gigabit（速さ）と gigabyte（容量）は別物、1バイト＝8ビット",
    "part": "news"
   },
   {
-   "start": 832.46,
-   "end": 835.81,
+   "start": 830.94,
+   "end": 834.29,
    "show": "The maintenance window is from 2 a.m. to 4 a.m.（メンテナンスの時間帯は午前2時から4時です）",
    "part": "news"
   },
   {
-   "start": 836.16,
-   "end": 855.36,
+   "start": 834.64,
+   "end": 853.76,
    "show": "from 〜 to 〜（〜から〜まで）／a.m.＝午前、p.m.＝午後",
    "part": "news"
   },
   {
-   "start": 855.71,
-   "end": 858.79,
+   "start": 854.11,
+   "end": 857.19,
    "show": "会話例",
    "part": "news"
   },
   {
-   "start": 859.14,
-   "end": 860.53,
+   "start": 857.54,
+   "end": 858.93,
    "show": "How fast is the link?（回線はどれくらい速いの？）",
    "part": "news"
   },
   {
-   "start": 860.88,
-   "end": 865.72,
+   "start": 859.28,
+   "end": 864.12,
    "show": "It's 10 gigabits per second. We need 500 gigabytes of storage for the backup.（10ギガビット毎秒です。バックアップ用に500ギガバイトのストレージが必要です）",
    "part": "news"
   },
   {
-   "start": 866.07,
-   "end": 867.39,
+   "start": 864.47,
+   "end": 865.79,
    "show": "When is the maintenance?（メンテナンスはいつ？）",
    "part": "news"
   },
   {
-   "start": 867.74,
-   "end": 871.09,
+   "start": 866.14,
+   "end": 869.49,
    "show": "The maintenance window is from 2 a.m. to 4 a.m.（メンテナンスの時間帯は午前2時から4時です）",
    "part": "news"
   },
   {
-   "start": 871.44,
-   "end": 885.0,
+   "start": 869.84,
+   "end": 883.4,
    "show": "もう一度フレーズ",
    "part": "news"
   },
   {
-   "start": 885.35,
-   "end": 887.02,
+   "start": 883.75,
+   "end": 885.42,
    "show": "It's 10 gigabits per second.（10ギガビット毎秒です）",
    "part": "news"
   },
   {
-   "start": 887.37,
-   "end": 889.71,
+   "start": 885.77,
+   "end": 888.11,
    "show": "We need 500 gigabytes of storage.（500ギガバイトのストレージが必要です）",
    "part": "news"
   },
   {
-   "start": 890.06,
-   "end": 893.41,
+   "start": 888.46,
+   "end": 891.81,
    "show": "The maintenance window is from 2 a.m. to 4 a.m.（メンテナンスの時間帯は午前2時から4時です）",
    "part": "news"
   },
   {
-   "start": 893.76,
-   "end": 915.76,
+   "start": 892.16,
+   "end": 914.16,
    "show": "まとめ：〜 gigabits per second／need 〜 gigabytes of 〜／from 〜 to 〜",
    "part": "news"
   },
   {
-   "start": 916.66,
-   "end": 927.66,
+   "start": 915.06,
+   "end": 926.06,
    "show": "今日の注目：Chrome 158の「Critical」脆弱性 → 更新＋再起動を",
    "part": "closing"
   },
   {
-   "start": 928.01,
-   "end": 940.49,
+   "start": 926.41,
+   "end": 938.89,
    "show": "次回：仮想基盤 #3「仮想マシンの実体」（実はファイルの集まり）",
    "part": "closing"
   },
   {
-   "start": 940.84,
-   "end": 946.08,
+   "start": 939.24,
+   "end": 944.48,
    "show": "いんふらじお、また次回",
    "part": "closing"
   }
@@ -795,51 +795,51 @@
    "kind": "opening",
    "index": 0,
    "start": 0.0,
-   "end": 38.78
+   "end": 38.3
   },
   {
    "kind": "news",
    "index": 0,
-   "start": 39.68,
-   "end": 184.29
+   "start": 39.2,
+   "end": 183.69
   },
   {
    "kind": "news",
    "index": 1,
-   "start": 185.19,
-   "end": 298.09
+   "start": 184.59,
+   "end": 298.85
   },
   {
    "kind": "news",
    "index": 2,
-   "start": 298.99,
-   "end": 419.86
+   "start": 299.75,
+   "end": 419.46
   },
   {
    "kind": "news",
    "index": 3,
-   "start": 420.76,
-   "end": 542.99
+   "start": 420.36,
+   "end": 541.63
   },
   {
    "kind": "news",
    "index": 4,
-   "start": 543.89,
-   "end": 772.08
+   "start": 542.53,
+   "end": 771.08
   },
   {
    "kind": "news",
    "index": 5,
-   "start": 772.98,
-   "end": 915.76
+   "start": 771.98,
+   "end": 914.16
   },
   {
    "kind": "closing",
    "index": 0,
-   "start": 916.66,
-   "end": 946.08
+   "start": 915.06,
+   "end": 944.48
   }
  ],
- "made_at": "2026-11-25T07:15:50+09:00",
+ "made_at": "2026-11-29T19:50:26+09:00",
  "engine": "irodori"
 }

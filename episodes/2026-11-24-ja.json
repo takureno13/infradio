@@ -370,7 +370,7 @@
   }
  ],
  "highlight": 0,
- "seconds": 864.62,
+ "seconds": 870.18,
  "lines_timed": [
   {
    "start": 0.0,
@@ -386,313 +386,313 @@
   },
   {
    "start": 22.5,
-   "end": 50.62,
+   "end": 49.78,
    "show": "ニュース4本／学習：仮想化とは何か／今日の英語",
    "part": "opening"
   },
   {
-   "start": 51.52,
-   "end": 74.92,
+   "start": 50.68,
+   "end": 74.08,
    "show": "VMware vCenter Serverの認証バイパス CVE-2026-123890、11/20にCISAのKEVに追加",
    "part": "news"
   },
   {
-   "start": 75.27,
-   "end": 94.63,
+   "start": 74.43,
+   "end": 93.51,
    "show": "CVSS v3.1 9.8（CRITICAL）／VMware Directory Serviceの認証バイパス",
    "part": "news"
   },
   {
-   "start": 94.98,
-   "end": 106.34,
+   "start": 93.86,
+   "end": 105.22,
    "show": "Broadcom VMSA-2026-0009（11/19公開）：回避策なし → 修正版へ更新",
    "part": "news"
   },
   {
-   "start": 106.69,
-   "end": 128.29,
+   "start": 105.57,
+   "end": 127.29,
    "show": "Google Threat Intelligence Group／Mandiant：ARMORY CASTLE（旧称UNC5221）が9月上旬にゼロデイ悪用",
    "part": "news"
   },
   {
-   "start": 128.64,
-   "end": 149.44,
+   "start": 127.64,
+   "end": 148.52,
    "show": "ディレクトリDBとSSO署名鍵を窃取 → MFAを回避し任意ユーザーになりすまし（Golden SAML）",
    "part": "news"
   },
   {
-   "start": 149.79,
-   "end": 170.59,
+   "start": 148.87,
+   "end": 169.67,
    "show": "修正版：9.1.1.0200／9.0.2.0200／8.0 U3m／VCF 5.2.5　※7.0は対応表に記載なし",
    "part": "news"
   },
   {
-   "start": 170.94,
-   "end": 180.02,
+   "start": 170.02,
+   "end": 179.1,
    "show": "同勧告：SDDC Manager 3件（CVE-2026-123891〜123893）、VMware Tools for Windows 1件（CVE-2026-123894）",
    "part": "news"
   },
   {
-   "start": 180.37,
-   "end": 199.73,
+   "start": 179.45,
+   "end": 199.01,
    "show": "更新だけで終わらせず、9月上旬まで遡って痕跡調査（不審なSSO管理者アカウントなど）",
    "part": "news"
   },
   {
-   "start": 200.63,
-   "end": 220.91,
+   "start": 199.91,
+   "end": 220.43,
    "show": "NGINXの脆弱性2件がPalo Alto NetworksのPAN-OSに影響（初版11/20）",
    "part": "news"
   },
   {
-   "start": 221.26,
-   "end": 250.7,
+   "start": 220.78,
+   "end": 249.22,
    "show": "CVSS 4.0 9.2（CRITICAL）／CVE-2026-123633：HTTP/2プロキシ処理のuse-after-free",
    "part": "news"
   },
   {
-   "start": 251.05,
-   "end": 263.65,
+   "start": 249.57,
+   "end": 262.17,
    "show": "CVE-2026-123007：HTTP/2フロー制御の整数アンダーフロー",
    "part": "news"
   },
   {
-   "start": 264.0,
-   "end": 277.48,
+   "start": 262.52,
+   "end": 276.0,
    "show": "影響はPAN-OS／PanoramaでHTTP/2を有効にしている場合のみ",
    "part": "news"
   },
   {
-   "start": 277.83,
-   "end": 301.63,
+   "start": 276.35,
+   "end": 300.91,
    "show": "修正版：12.2.4-h3〜／12.1.7-h15・12.1.10-h6〜／11.2.10-h19・11.2.13-h6・11.2.16-h3〜　回避策：HTTP/2無効化",
    "part": "news"
   },
   {
-   "start": 301.98,
-   "end": 324.22,
+   "start": 301.26,
+   "end": 324.5,
    "show": "11/18公表の研究「NGINX2Root」の5件のうち2件。NGINX（オープンソース版）は1.30.7／1.31.9などで修正",
    "part": "news"
   },
   {
-   "start": 325.12,
-   "end": 345.92,
+   "start": 325.4,
+   "end": 346.4,
    "show": "Ghostscriptの脆弱性「Upload2Shell」（CVE-2026-125396）",
    "part": "news"
   },
   {
-   "start": 346.27,
-   "end": 357.95,
+   "start": 346.75,
+   "end": 358.43,
    "show": "フォント読み込み処理の不備／ImageMagick経由のPDF等の処理で影響の可能性",
    "part": "news"
   },
   {
-   "start": 358.3,
-   "end": 376.9,
+   "start": 358.78,
+   "end": 377.38,
    "show": "エックスサーバー：11/23 16:40頃からImageMagickでのPDF・PostScript・EPS・AI・XPS処理を一時制限",
    "part": "news"
   },
   {
-   "start": 377.25,
-   "end": 396.17,
+   "start": 377.73,
+   "end": 396.89,
    "show": "PDFサムネイル生成などが一時利用不可／PDFのアップロード・閲覧、JPEG・PNG等の処理は影響なし",
    "part": "news"
   },
   {
-   "start": 396.52,
-   "end": 416.44,
+   "start": 397.24,
+   "end": 417.44,
    "show": "攻撃・被害は未確認。修正版への更新後に制限解除予定",
    "part": "news"
   },
   {
-   "start": 417.34,
-   "end": 431.54,
+   "start": 418.34,
+   "end": 432.54,
    "show": "Anthropic、IPOの完了を発表（11/20）",
    "part": "news"
   },
   {
-   "start": 431.89,
-   "end": 453.49,
+   "start": 432.89,
+   "end": 454.49,
    "show": "公開価格$83／Class A 11億2,700万株／総額約935億ドル（うち約916億ドルが同社へ）",
    "part": "news"
   },
   {
-   "start": 453.84,
-   "end": 477.44,
+   "start": 454.84,
+   "end": 479.04,
    "show": "7社への私募で約260億ドル（IPOと合わせて約1,195億ドル）",
    "part": "news"
   },
   {
-   "start": 477.79,
-   "end": 498.27,
+   "start": 479.39,
+   "end": 499.47,
    "show": "11/19 Nasdaqで取引開始（ティッカー：ANT）初値$111.50、初日終値$97.17",
    "part": "news"
   },
   {
-   "start": 498.62,
-   "end": 513.34,
+   "start": 499.82,
+   "end": 514.54,
    "show": "私募の買い手は半導体・クラウド大手 → AIの計算基盤をめぐる結びつき",
    "part": "news"
   },
   {
-   "start": 514.24,
-   "end": 528.8,
+   "start": 515.44,
+   "end": 530.0,
    "show": "前回の復習：Nutanixのアーキテクチャ（AOS・分散ストレージ・Prism）",
    "part": "news"
   },
   {
-   "start": 529.15,
-   "end": 542.87,
+   "start": 530.35,
+   "end": 544.07,
    "show": "今回から新カリキュラム：仮想基盤 #1",
    "part": "news"
   },
   {
-   "start": 543.22,
-   "end": 558.62,
+   "start": 544.42,
+   "end": 559.82,
    "show": "たとえ：大きな会議室を1チームが専用で使い、ほとんど空いている",
    "part": "news"
   },
   {
-   "start": 558.97,
-   "end": 578.29,
+   "start": 560.17,
+   "end": 580.41,
    "show": "間仕切りで区切る → 複数チームが同時に、互いに干渉せず使える",
    "part": "news"
   },
   {
-   "start": 578.64,
-   "end": 601.24,
+   "start": 580.76,
+   "end": 603.56,
    "show": "1台の物理サーバーをソフトで区切り、複数のサーバーとして使う",
    "part": "news"
   },
   {
-   "start": 601.59,
-   "end": 621.15,
+   "start": 603.91,
+   "end": 624.59,
    "show": "用語①仮想マシン（VM）　用語②仮想化",
    "part": "news"
   },
   {
-   "start": 621.5,
-   "end": 645.18,
+   "start": 624.94,
+   "end": 649.62,
    "show": "なぜ必要？ サーバーの平均使用率は15〜25%程度のことも（10のうち2くらい）",
    "part": "news"
   },
   {
-   "start": 645.53,
-   "end": 663.17,
+   "start": 649.97,
+   "end": 667.61,
    "show": "1台に多数のVMを集約 → 台数を減らし、余った力を有効活用",
    "part": "news"
   },
   {
-   "start": 663.52,
-   "end": 688.72,
+   "start": 667.96,
+   "end": 694.24,
    "show": "注意点：土台の1台が止まると全VMに影響／作りやすい分、放置に注意",
    "part": "news"
   },
   {
-   "start": 689.07,
-   "end": 706.79,
+   "start": 694.59,
+   "end": 712.31,
    "show": "まとめ：仮想化＝1台を区切って複数に／仮想マシン＝区切られた一つひとつ",
    "part": "news"
   },
   {
-   "start": 707.69,
-   "end": 722.41,
+   "start": 713.21,
+   "end": 727.93,
    "show": "今日の場面：朝会やチャットで「今やっていること」を伝える",
    "part": "news"
   },
   {
-   "start": 722.76,
-   "end": 724.62,
+   "start": 728.28,
+   "end": 730.14,
    "show": "I'm working on the network settings.（ネットワークの設定に取り組んでいます）",
    "part": "news"
   },
   {
-   "start": 724.97,
-   "end": 742.49,
+   "start": 730.49,
+   "end": 748.01,
    "show": "working on ＋ 作業の対象 ＝「〜に取り組んでいる」",
    "part": "news"
   },
   {
-   "start": 742.84,
-   "end": 744.61,
+   "start": 748.36,
+   "end": 750.13,
    "show": "I'm looking into the login error.（ログインエラーを調べています）",
    "part": "news"
   },
   {
-   "start": 744.96,
-   "end": 763.8,
+   "start": 750.48,
+   "end": 769.32,
    "show": "looking into ＝「〜を調べている」（原因がまだ分からない段階）",
    "part": "news"
   },
   {
-   "start": 764.15,
-   "end": 766.0,
+   "start": 769.67,
+   "end": 771.52,
    "show": "I'm stuck on the firewall config.（ファイアウォールの設定でつまずいています）",
    "part": "news"
   },
   {
-   "start": 766.35,
-   "end": 782.23,
+   "start": 771.87,
+   "end": 787.75,
    "show": "stuck on ＝「〜で動けなくなっている」（助けがほしいとき）",
    "part": "news"
   },
   {
-   "start": 782.58,
-   "end": 785.66,
+   "start": 788.1,
+   "end": 791.18,
    "show": "会話例",
    "part": "news"
   },
   {
-   "start": 786.01,
-   "end": 787.48,
+   "start": 791.53,
+   "end": 793.0,
    "show": "What are you working on today?（今日は何をやっているの？）",
    "part": "news"
   },
   {
-   "start": 787.83,
-   "end": 792.23,
+   "start": 793.35,
+   "end": 797.75,
    "show": "I'm working on the server migration. I'm stuck on the firewall config, though.（サーバーの移行に取り組んでいます。ただ、ファイアウォールの設定でつまずいています）",
    "part": "news"
   },
   {
-   "start": 792.58,
-   "end": 809.78,
+   "start": 798.1,
+   "end": 815.34,
    "show": "though ＝ 文の最後で「ただ、〜だけど」",
    "part": "news"
   },
   {
-   "start": 810.13,
-   "end": 813.01,
+   "start": 815.69,
+   "end": 818.57,
    "show": "もう一度",
    "part": "news"
   },
   {
-   "start": 813.36,
-   "end": 816.47,
+   "start": 818.92,
+   "end": 822.03,
    "show": "I'm working on 〜. / I'm looking into 〜. / I'm stuck on 〜.",
    "part": "news"
   },
   {
-   "start": 816.82,
-   "end": 832.46,
+   "start": 822.38,
+   "end": 838.02,
    "show": "まとめ：取り組む＝working on／調べる＝looking into／つまずく＝stuck on",
    "part": "news"
   },
   {
-   "start": 833.36,
-   "end": 848.8,
+   "start": 838.92,
+   "end": 854.36,
    "show": "今日の注目：vCenter CVE-2026-123890 — 更新＋9月上旬まで遡った痕跡調査を",
    "part": "closing"
   },
   {
-   "start": 849.15,
-   "end": 858.27,
+   "start": 854.71,
+   "end": 863.83,
    "show": "次回：仮想基盤 #2「ハイパーバイザーの役割」",
    "part": "closing"
   },
   {
-   "start": 858.62,
-   "end": 864.62,
+   "start": 864.18,
+   "end": 870.18,
    "show": "いんふらじお",
    "part": "closing"
   }
@@ -702,51 +702,51 @@
    "kind": "opening",
    "index": 0,
    "start": 0.0,
-   "end": 50.62
+   "end": 49.78
   },
   {
    "kind": "news",
    "index": 0,
-   "start": 51.52,
-   "end": 199.73
+   "start": 50.68,
+   "end": 199.01
   },
   {
    "kind": "news",
    "index": 1,
-   "start": 200.63,
-   "end": 324.22
+   "start": 199.91,
+   "end": 324.5
   },
   {
    "kind": "news",
    "index": 2,
-   "start": 325.12,
-   "end": 416.44
+   "start": 325.4,
+   "end": 417.44
   },
   {
    "kind": "news",
    "index": 3,
-   "start": 417.34,
-   "end": 513.34
+   "start": 418.34,
+   "end": 514.54
   },
   {
    "kind": "news",
    "index": 4,
-   "start": 514.24,
-   "end": 706.79
+   "start": 515.44,
+   "end": 712.31
   },
   {
    "kind": "news",
    "index": 5,
-   "start": 707.69,
-   "end": 832.46
+   "start": 713.21,
+   "end": 838.02
   },
   {
    "kind": "closing",
    "index": 0,
-   "start": 833.36,
-   "end": 864.62
+   "start": 838.92,
+   "end": 870.18
   }
  ],
- "made_at": "2026-11-24T07:17:06+09:00",
+ "made_at": "2026-11-29T19:24:26+09:00",
  "engine": "irodori"
 }

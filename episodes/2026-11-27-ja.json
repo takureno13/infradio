@@ -411,7 +411,7 @@
   }
  ],
  "highlight": 2,
- "seconds": 1079.98,
+ "seconds": 1076.54,
  "lines_timed": [
   {
    "start": 0.0,
@@ -427,120 +427,120 @@
   },
   {
    "start": 20.58,
-   "end": 48.78,
+   "end": 48.62,
    "show": "ニュース4本 → 学習：従来の3階層構成 → 今日の英語",
    "part": "opening"
   },
   {
-   "start": 49.68,
-   "end": 63.8,
+   "start": 49.52,
+   "end": 63.64,
    "show": "ソフトバンク、聴覚障害の従業員にスマートグラス導入（11/26発表）",
    "part": "news"
   },
   {
-   "start": 64.15,
-   "end": 72.15,
+   "start": 63.99,
+   "end": 71.99,
    "show": "相手の顔を見ながら会話の内容を文字で確認",
    "part": "news"
   },
   {
-   "start": 72.5,
-   "end": 87.18,
+   "start": 72.34,
+   "end": 87.02,
    "show": "音声認識・文字起こしはスマホ内で完結／専用アプリを約2カ月で独自開発",
    "part": "news"
   },
   {
-   "start": 87.53,
-   "end": 96.57,
+   "start": 87.37,
+   "end": 96.41,
    "show": "名前を呼ばれたら振動＋表示で通知／社内用語を登録できる辞書機能",
    "part": "news"
   },
   {
-   "start": 96.92,
-   "end": 115.92,
+   "start": 96.76,
+   "end": 115.76,
    "show": "希望者132人に配布／約7割が満足",
    "part": "news"
   },
   {
-   "start": 116.27,
-   "end": 125.19,
+   "start": 116.11,
+   "end": 125.03,
    "show": "現場の困りごとに合わせた機能を短期間で作り込み",
    "part": "news"
   },
   {
-   "start": 126.09,
-   "end": 146.81,
+   "start": 125.93,
+   "end": 146.69,
    "show": "物語コーポレーション、委託先が運用管理するシステムに不正アクセス（11/26発表）",
    "part": "news"
   },
   {
-   "start": 147.16,
-   "end": 161.6,
+   "start": 147.04,
+   "end": 161.48,
    "show": "3区分で合計79,799件（各区分の合計で、実人数ではない）",
    "part": "news"
   },
   {
-   "start": 161.95,
-   "end": 184.59,
+   "start": 161.83,
+   "end": 184.71,
    "show": "①ブランドサイト問い合わせフォーム：76,507件（2024/7/16～2026/11/11、げん屋を除く国内全ブランド）",
    "part": "news"
   },
   {
-   "start": 184.94,
-   "end": 202.14,
+   "start": 185.06,
+   "end": 202.26,
    "show": "②SNS撮影の問い合わせ：302件／③社内コンテスト応募：2,990件（従業員・内定者のみ）",
    "part": "news"
   },
   {
-   "start": 202.49,
-   "end": 226.25,
+   "start": 202.61,
+   "end": 227.13,
    "show": "氏名・電話番号・メールアドレス・問い合わせ内容・利用店舗/日時・IPアドレス／任意の年齢・会員番号・レシート画像など",
    "part": "news"
   },
   {
-   "start": 226.6,
-   "end": 248.36,
+   "start": 227.48,
+   "end": 249.04,
    "show": "原因：第三者による断続的な攻撃（侵入経路は未公表）／11/11に確認し通信遮断",
    "part": "news"
   },
   {
-   "start": 248.71,
-   "end": 262.31,
+   "start": 249.39,
+   "end": 262.99,
    "show": "公開・不正利用は現時点で確認されず／個人情報保護委員会・警察に対応",
    "part": "news"
   },
   {
-   "start": 262.66,
-   "end": 283.94,
+   "start": 263.34,
+   "end": 284.62,
    "show": "10/5にもアプリ会員情報10,788,963件の漏えいを公表（今回との関連は示されず）",
    "part": "news"
   },
   {
-   "start": 284.29,
-   "end": 306.81,
+   "start": 284.97,
+   "end": 307.25,
    "show": "相談窓口 0120-795-775（10時～18時、土日祝含む）／パスワードやカード情報を尋ねることはない",
    "part": "news"
   },
   {
-   "start": 307.16,
-   "end": 319.72,
+   "start": 307.6,
+   "end": 320.16,
    "show": "委託先を含めたシステム管理の重要性",
    "part": "news"
   },
   {
-   "start": 320.62,
-   "end": 341.86,
+   "start": 321.06,
+   "end": 342.22,
    "show": "CISA、複数の脆弱性をKEV（既知の悪用された脆弱性カタログ）に追加（11/25 米国時間）",
    "part": "news"
   },
   {
-   "start": 342.21,
-   "end": 358.49,
+   "start": 342.57,
+   "end": 358.85,
    "show": "Xen Orchestra 認証回避（CVE-2026-133469）／開発元Vatesが悪用を明記",
    "part": "news"
   },
   {
-   "start": 358.84,
+   "start": 359.2,
    "end": 378.36,
    "show": "細工したCookieで認証回避→Admin権限で操作／CVSS 3.1：9.8（Critical）",
    "part": "news"
@@ -559,253 +559,253 @@
   },
   {
    "start": 411.49,
-   "end": 444.93,
+   "end": 439.81,
    "show": "Juniper Session Smart Conductor OSコマンドインジェクション（CVE-2026-103406、CVSS 9.8）／修正版 7.0.5・7.1.7・7.2.3以降",
    "part": "news"
   },
   {
-   "start": 445.28,
-   "end": 467.68,
+   "start": 440.16,
+   "end": 462.44,
    "show": "Mitel MiCollab 脆弱性5件（認証不要、うち2件は任意コマンド実行の恐れ）／11/16に修正公開",
    "part": "news"
   },
   {
-   "start": 468.03,
-   "end": 487.39,
+   "start": 462.79,
+   "end": 482.75,
    "show": "管理系製品の乗っ取りは被害が広がる → バージョン確認と更新を最優先に",
    "part": "news"
   },
   {
-   "start": 488.29,
-   "end": 501.61,
+   "start": 483.65,
+   "end": 496.97,
    "show": "Nutanix、ラジブ・ラマスワミCEOが退任へ（11/24発表）",
    "part": "news"
   },
   {
-   "start": 501.96,
-   "end": 510.72,
+   "start": 497.32,
+   "end": 506.08,
    "show": "6年前に競合VMwareから移りCEOに就任",
    "part": "news"
   },
   {
-   "start": 511.07,
-   "end": 537.47,
+   "start": 506.43,
+   "end": 533.27,
    "show": "後任決定までCEO続投→その後シニアアドバイザー／後任探しの期限は2027年4月30日",
    "part": "news"
   },
   {
-   "start": 537.82,
-   "end": 565.9,
+   "start": 533.62,
+   "end": 561.7,
    "show": "FY2027 Q1：売上高7億7,240万ドル（前年同期比+15％）／調整後EPS 73セント（予想61セント）／今期見通し8.2億～8.3億ドル",
    "part": "news"
   },
   {
-   "start": 566.25,
-   "end": 594.85,
+   "start": 562.05,
+   "end": 589.85,
    "show": "「第3の章」：①HCIのリーダー → ②サブスク型プラットフォーム企業へ → ③AIの時代へ",
    "part": "news"
   },
   {
-   "start": 595.2,
-   "end": 614.36,
+   "start": 590.2,
+   "end": 609.36,
    "show": "株価：当日5％超下落、時間外でさらに8％下落",
    "part": "news"
   },
   {
-   "start": 614.71,
-   "end": 625.67,
+   "start": 609.71,
+   "end": 620.67,
    "show": "HCIは学習コーナーでも今後登場予定",
    "part": "news"
   },
   {
-   "start": 626.57,
-   "end": 650.17,
+   "start": 621.57,
+   "end": 645.33,
    "show": "前回のおさらい：仮想マシンの正体＝ファイルの集まり（仮想ディスク＋設定ファイル）",
    "part": "news"
   },
   {
-   "start": 650.52,
-   "end": 666.92,
+   "start": 645.68,
+   "end": 662.92,
    "show": "ファイルだからコピーも引っ越しもできる → 今日は「保存場所」の話から",
    "part": "news"
   },
   {
-   "start": 667.27,
-   "end": 678.47,
+   "start": 663.27,
+   "end": 674.47,
    "show": "たとえ：大きな社員食堂の厨房",
    "part": "news"
   },
   {
-   "start": 678.82,
-   "end": 707.7,
+   "start": 674.82,
+   "end": 703.46,
    "show": "調理台（料理する）／食材倉庫（しまう）／通路（運ぶ）が別々",
    "part": "news"
   },
   {
-   "start": 708.05,
-   "end": 734.13,
+   "start": 703.81,
+   "end": 730.17,
    "show": "サーバー＝調理台／ストレージ＝食材倉庫／ネットワーク＝通路",
    "part": "news"
   },
   {
-   "start": 734.48,
-   "end": 752.76,
+   "start": 730.52,
+   "end": 748.44,
    "show": "専用の機械が別々に置かれ、ケーブルでつながる",
    "part": "news"
   },
   {
-   "start": 753.11,
-   "end": 775.71,
+   "start": 748.79,
+   "end": 772.75,
    "show": "用語①：3階層構成（サーバー・ストレージ・ネットワークが別々の箱）",
    "part": "news"
   },
   {
-   "start": 776.06,
-   "end": 790.9,
+   "start": 773.1,
+   "end": 787.94,
    "show": "仮想マシンのファイルは真ん中の大きなストレージの箱へ",
    "part": "news"
   },
   {
-   "start": 791.25,
-   "end": 806.61,
+   "start": 788.29,
+   "end": 803.65,
    "show": "用語②：共有ストレージ（たくさんのサーバーが1つの大きな保存場所を共用）",
    "part": "news"
   },
   {
-   "start": 806.96,
-   "end": 830.68,
+   "start": 804.0,
+   "end": 828.16,
    "show": "共有の倉庫にあれば、どのホストからでも同じファイルを読める → 引っ越しが楽に",
    "part": "news"
   },
   {
-   "start": 831.03,
-   "end": 863.91,
+   "start": 828.51,
+   "end": 858.51,
    "show": "分けた理由：専門家が作る専用の箱のほうが性能・信頼性が高かった",
    "part": "news"
   },
   {
-   "start": 864.26,
-   "end": 893.98,
+   "start": 858.86,
+   "end": 887.82,
    "show": "まとめ：3階層構成／共有ストレージ　次回：3階層の困りごと",
    "part": "news"
   },
   {
-   "start": 894.88,
-   "end": 915.72,
+   "start": 888.72,
+   "end": 910.52,
    "show": "場面：チームのチャットや口頭で、確認をお願いするとき",
    "part": "news"
   },
   {
-   "start": 916.07,
-   "end": 917.78,
+   "start": 910.87,
+   "end": 912.58,
    "show": "Could you check the server status?（サーバーの状態を確認してもらえますか）",
    "part": "news"
   },
   {
-   "start": 918.13,
-   "end": 946.17,
+   "start": 912.93,
+   "end": 941.09,
    "show": "Could you check ＋ 確認してほしいもの／Could you は Can you よりやわらかい",
    "part": "news"
   },
   {
-   "start": 946.52,
-   "end": 948.1,
+   "start": 941.44,
+   "end": 943.02,
    "show": "Could you let me know when it's done?（終わったら教えてもらえますか）",
    "part": "news"
   },
   {
-   "start": 948.45,
-   "end": 963.69,
+   "start": 943.37,
+   "end": 958.61,
    "show": "let me know＝私に知らせて／when it's done＝それが終わったら",
    "part": "news"
   },
   {
-   "start": 964.04,
-   "end": 965.53,
+   "start": 958.96,
+   "end": 960.45,
    "show": "I'll check and get back to you.（確認して折り返し連絡します）",
    "part": "news"
   },
   {
-   "start": 965.88,
-   "end": 980.68,
+   "start": 960.8,
+   "end": 975.6,
    "show": "I'll check＝確認します／get back to you＝折り返し連絡します",
    "part": "news"
   },
   {
-   "start": 981.03,
-   "end": 988.35,
+   "start": 975.95,
+   "end": 983.27,
    "show": "会話例",
    "part": "news"
   },
   {
-   "start": 988.7,
-   "end": 990.41,
+   "start": 983.62,
+   "end": 985.33,
    "show": "A: Could you check the server status?（サーバーの状態を確認してもらえますか）",
    "part": "news"
   },
   {
-   "start": 990.76,
-   "end": 992.63,
+   "start": 985.68,
+   "end": 987.55,
    "show": "B: Sure. I'll check and get back to you.（もちろんです。確認して折り返し連絡します）",
    "part": "news"
   },
   {
-   "start": 992.98,
-   "end": 994.56,
+   "start": 987.9,
+   "end": 989.48,
    "show": "A: Could you let me know when it's done?（終わったら教えてもらえますか）",
    "part": "news"
   },
   {
-   "start": 994.91,
-   "end": 995.81,
+   "start": 989.83,
+   "end": 990.73,
    "show": "B: Of course.（もちろんです）",
    "part": "news"
   },
   {
-   "start": 996.16,
-   "end": 1016.2,
+   "start": 991.08,
+   "end": 1012.4,
    "show": "もう一度フレーズを確認",
    "part": "news"
   },
   {
-   "start": 1016.55,
-   "end": 1018.25,
+   "start": 1012.75,
+   "end": 1014.45,
    "show": "Could you check the server status?（サーバーの状態を確認してもらえますか）",
    "part": "news"
   },
   {
-   "start": 1018.6,
-   "end": 1020.18,
+   "start": 1014.8,
+   "end": 1016.38,
    "show": "Could you let me know when it's done?（終わったら教えてもらえますか）",
    "part": "news"
   },
   {
-   "start": 1020.53,
-   "end": 1022.03,
+   "start": 1016.73,
+   "end": 1018.23,
    "show": "I'll check and get back to you.（確認して折り返し連絡します）",
    "part": "news"
   },
   {
-   "start": 1022.38,
-   "end": 1044.14,
+   "start": 1018.58,
+   "end": 1040.7,
    "show": "まとめ：Could you check 〜? ／ let me know when it's done ／ I'll check and get back to you.",
    "part": "news"
   },
   {
-   "start": 1045.04,
-   "end": 1061.16,
+   "start": 1041.6,
+   "end": 1057.72,
    "show": "今日の注目：Xen Orchestraなど悪用中の脆弱性 → バージョン確認と更新を",
    "part": "closing"
   },
   {
-   "start": 1061.51,
-   "end": 1074.31,
+   "start": 1058.07,
+   "end": 1070.87,
    "show": "次回：仮想基盤 #5「3階層の困りごと」",
    "part": "closing"
   },
   {
-   "start": 1074.66,
-   "end": 1079.98,
+   "start": 1071.22,
+   "end": 1076.54,
    "show": "よい週末を。いんふらじおでした",
    "part": "closing"
   }
@@ -815,51 +815,51 @@
    "kind": "opening",
    "index": 0,
    "start": 0.0,
-   "end": 48.78
+   "end": 48.62
   },
   {
    "kind": "news",
    "index": 0,
-   "start": 49.68,
-   "end": 125.19
+   "start": 49.52,
+   "end": 125.03
   },
   {
    "kind": "news",
    "index": 1,
-   "start": 126.09,
-   "end": 319.72
+   "start": 125.93,
+   "end": 320.16
   },
   {
    "kind": "news",
    "index": 2,
-   "start": 320.62,
-   "end": 487.39
+   "start": 321.06,
+   "end": 482.75
   },
   {
    "kind": "news",
    "index": 3,
-   "start": 488.29,
-   "end": 625.67
+   "start": 483.65,
+   "end": 620.67
   },
   {
    "kind": "news",
    "index": 4,
-   "start": 626.57,
-   "end": 893.98
+   "start": 621.57,
+   "end": 887.82
   },
   {
    "kind": "news",
    "index": 5,
-   "start": 894.88,
-   "end": 1044.14
+   "start": 888.72,
+   "end": 1040.7
   },
   {
    "kind": "closing",
    "index": 0,
-   "start": 1045.04,
-   "end": 1079.98
+   "start": 1041.6,
+   "end": 1076.54
   }
  ],
- "made_at": "2026-11-27T07:18:12+09:00",
+ "made_at": "2026-11-29T20:23:48+09:00",
  "engine": "irodori"
 }

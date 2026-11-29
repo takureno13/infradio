@@ -405,7 +405,7 @@
   }
  ],
  "highlight": 0,
- "seconds": 994.51,
+ "seconds": 998.31,
  "lines_timed": [
   {
    "start": 0.0,
@@ -421,379 +421,379 @@
   },
   {
    "start": 17.02,
-   "end": 41.1,
+   "end": 41.3,
    "show": "ニュース4本：楽天証券 漏えい第2報／CrowdStrike×Zscaler／富士通×OpenAI／Sakana Namazu Small　学習：仮想マシンの実体　英語：障害の第一報",
    "part": "opening"
   },
   {
-   "start": 42.0,
-   "end": 52.52,
+   "start": 42.2,
+   "end": 52.72,
    "show": "楽天証券、顧客情報漏えいの調査結果 第2報を公表（11月24日）",
    "part": "news"
   },
   {
-   "start": 52.87,
-   "end": 68.87,
+   "start": 53.07,
+   "end": 69.07,
    "show": "個人情報：約441万件／部店・お客様コードとログインIDのみ：約1,198万口座",
    "part": "news"
   },
   {
-   "start": 69.22,
-   "end": 93.3,
+   "start": 69.42,
+   "end": 93.26,
    "show": "内訳：口座保有者 約322万口座／口座未開設者 約119万件（重複を含む可能性あり）",
    "part": "news"
   },
   {
-   "start": 93.65,
-   "end": 120.81,
+   "start": 93.61,
+   "end": 120.05,
    "show": "新たに7項目：性別／国籍／FAX番号／入金先口座情報／口座開設・受付・解約状況／口座登録アンケート情報／口座登録状況",
    "part": "news"
   },
   {
-   "start": 121.16,
-   "end": 150.68,
+   "start": 120.4,
+   "end": 149.12,
    "show": "商品別資産情報 約168万件／自己申告の年収 約1.4万件／自己申告の資産 約271万件（保有銘柄・取引情報・詳細金額は含まれず）",
    "part": "news"
   },
   {
-   "start": 151.03,
-   "end": 172.95,
+   "start": 149.47,
+   "end": 172.43,
    "show": "11/16 不正アクセスの可能性を検知・遮断 → 11/11 にテスト環境から漏えいのおそれ。原因・侵入経路は調査中",
    "part": "news"
   },
   {
-   "start": 173.3,
-   "end": 193.9,
+   "start": 172.78,
+   "end": 194.06,
    "show": "パスワード・暗証番号の漏えい、不正取引は現時点で確認されず。ログインIDは楽天IDとは異なる",
    "part": "news"
   },
   {
-   "start": 194.25,
-   "end": 210.77,
+   "start": 194.41,
+   "end": 210.93,
    "show": "11/19 金融庁が報告徴求命令。問い合わせ：0120-862-274（平日8:30〜17:00、土日9:00〜17:00）",
    "part": "news"
   },
   {
-   "start": 211.12,
-   "end": 224.8,
+   "start": 211.28,
+   "end": 224.96,
    "show": "テスト環境の守りも本番と同じく重要",
    "part": "news"
   },
   {
-   "start": 225.7,
-   "end": 241.1,
+   "start": 225.86,
+   "end": 241.26,
    "show": "CrowdStrikeがZscalerの買収で最終合意（11月23日）",
    "part": "news"
   },
   {
-   "start": 241.45,
-   "end": 260.57,
+   "start": 241.61,
+   "end": 260.13,
    "show": "全額株式交換・企業価値 約439億ドル／Zscaler株1株 → CrowdStrike株1.135株",
    "part": "news"
   },
   {
-   "start": 260.92,
-   "end": 282.56,
+   "start": 260.48,
+   "end": 282.12,
    "show": "1株あたり約260.41ドル（約34%のプレミアム）／保有比率 CrowdStrike株主 約84.1%：Zscaler株主 約15.9%",
    "part": "news"
   },
   {
-   "start": 282.91,
-   "end": 302.75,
+   "start": 282.47,
+   "end": 302.87,
    "show": "端末（エンドポイント）の保護 ＋ ネットワーク側のゼロトラスト → Falconプラットフォームに統合",
    "part": "news"
   },
   {
-   "start": 303.1,
-   "end": 323.42,
+   "start": 303.22,
+   "end": 323.34,
    "show": "ユーザー・アプリ・AIエージェントが直接クラウドへ。データセンター前提のファイアウォールやVPNでは見えない通信が増加",
    "part": "news"
   },
   {
-   "start": 323.77,
-   "end": 339.45,
+   "start": 323.69,
+   "end": 339.17,
    "show": "Zscaler：Fortune 500の約50%が顧客／200拠点以上／Zero Trust Exchangeは1日7,500億件超を処理",
    "part": "news"
   },
   {
-   "start": 339.8,
-   "end": 366.64,
+   "start": 339.52,
+   "end": 366.52,
    "show": "統合後のARR 100億ドル超／完了予定：CrowdStrike 2028会計年度後半（2027年後半ごろ）／Zscaler事業はJay Chaudhry氏が引き続き率いる",
    "part": "news"
   },
   {
-   "start": 367.54,
-   "end": 385.26,
+   "start": 367.42,
+   "end": 385.14,
    "show": "富士通、OpenAIの「Daybreak Defense Network」に参画し脆弱性診断サービスを開始（11月25日）",
    "part": "news"
   },
   {
-   "start": 385.61,
-   "end": 405.01,
+   "start": 385.49,
+   "end": 405.13,
    "show": "発見 → 悪用可能性の検証 → 修正方法の提示 → 修正後の再診断 を一貫して支援",
    "part": "news"
   },
   {
-   "start": 405.36,
-   "end": 434.24,
+   "start": 405.48,
+   "end": 434.2,
    "show": "ハイブリッド診断：動的診断（許可範囲での疑似攻撃）× 静的診断（ソースコード解析）",
    "part": "news"
   },
   {
-   "start": 434.59,
-   "end": 455.23,
+   "start": 434.55,
+   "end": 455.55,
    "show": "悪用可能性を検証した脆弱性を中心に報告。レポートに原因・該当箇所・PoC・修正方法を含む",
    "part": "news"
   },
   {
-   "start": 455.58,
-   "end": 480.78,
+   "start": 455.9,
+   "end": 481.94,
    "show": "2026年5月 OpenAIと連携開始／約30社にレッドチームテスト、全組織で侵入に成功",
    "part": "news"
   },
   {
-   "start": 481.13,
-   "end": 493.93,
+   "start": 482.29,
+   "end": 495.09,
    "show": "日立製作所も11月20日に参画",
    "part": "news"
   },
   {
-   "start": 494.83,
-   "end": 506.39,
+   "start": 495.99,
+   "end": 507.55,
    "show": "Sakana AI、300億パラメータのLLM「Sakana Namazu Small」を発表（11月25日）",
    "part": "news"
   },
   {
-   "start": 506.74,
-   "end": 519.66,
+   "start": 507.9,
+   "end": 520.82,
    "show": "NVIDIA Nemotron 3 Nanoの事前学習ベースモデルに、継続事前学習〜事後学習を実施",
    "part": "news"
   },
   {
-   "start": 520.01,
-   "end": 545.05,
+   "start": 521.17,
+   "end": 546.69,
    "show": "思考モデル（reasoning model）。想定用途：長い文書の要約・根拠付き回答、Web検索を組み合わせた調査",
    "part": "news"
   },
   {
-   "start": 545.4,
-   "end": 561.96,
+   "start": 547.04,
+   "end": 563.32,
    "show": "比較対象：Nemotron 3 Nano（30B-A3B）、Nemotron 3 Super（120B-A12B）→ 25種類のベンチマーク平均で両方を上回る",
    "part": "news"
   },
   {
-   "start": 562.31,
-   "end": 580.91,
+   "start": 563.67,
+   "end": 582.39,
    "show": "強み：Web検索を活用した調査、長文理解・根拠に基づく回答／課題：内部知識のみで答えるタスク（Knowledge）",
    "part": "news"
   },
   {
-   "start": 581.26,
-   "end": 597.1,
+   "start": 582.74,
+   "end": 598.58,
    "show": "GENIAC（経済産業省・NEDO）の支援成果を活用／オンプレミス提供の詳細は12月前半に発表予定",
    "part": "news"
   },
   {
-   "start": 598.0,
-   "end": 613.56,
+   "start": 599.48,
+   "end": 615.04,
    "show": "復習：1台の物理サーバーを区切って使う＝仮想化／区切られた一つひとつ＝仮想マシン（VM）",
    "part": "news"
   },
   {
-   "start": 613.91,
-   "end": 632.71,
+   "start": 615.39,
+   "end": 634.71,
    "show": "復習：管理人＝ハイパーバイザー／土台＝ホスト。今日は「なぜ別のホストへ移せるのか」",
    "part": "news"
   },
   {
-   "start": 633.06,
-   "end": 653.38,
+   "start": 635.06,
+   "end": 655.42,
    "show": "たとえ：組み立て式の家具は「説明書」と「部品の箱」があれば、どこでも同じものを組み立てられる",
    "part": "news"
   },
   {
-   "start": 653.73,
-   "end": 667.73,
+   "start": 655.77,
+   "end": 669.77,
    "show": "仮想マシンの正体 ＝ ホストの保存場所に置かれたファイルの集まり",
    "part": "news"
   },
   {
-   "start": 668.08,
-   "end": 682.44,
+   "start": 670.12,
+   "end": 684.48,
    "show": "ハイパーバイザーがファイルを読み込む → 書かれた内容どおりに資源を配る → 仮想マシンが起動",
    "part": "news"
   },
   {
-   "start": 682.79,
-   "end": 705.23,
+   "start": 684.83,
+   "end": 707.07,
    "show": "新出用語①：仮想ディスク ＝ OS・アプリ・データが丸ごと入ったファイル（保存場所の中身）",
    "part": "news"
   },
   {
-   "start": 705.58,
-   "end": 725.3,
+   "start": 707.42,
+   "end": 727.82,
    "show": "新出用語②：設定ファイル ＝ OSやメモリの量などが書かれた「設計図」",
    "part": "news"
   },
   {
-   "start": 725.65,
-   "end": 735.33,
+   "start": 728.17,
+   "end": 737.85,
    "show": "ほかに記録用のファイルなども。まずは「仮想ディスク」と「設定ファイル」の2つ",
    "part": "news"
   },
   {
-   "start": 735.68,
-   "end": 752.32,
+   "start": 738.2,
+   "end": 754.84,
    "show": "なぜ大事？ ファイルだから → コピーできる（同じVMを増やす・まるごと控えを取る）",
    "part": "news"
   },
   {
-   "start": 752.67,
-   "end": 773.87,
+   "start": 755.19,
+   "end": 776.99,
    "show": "ファイルだから → 別のホストへ移せる（故障や点検のときも動かし続けられる）",
    "part": "news"
   },
   {
-   "start": 774.22,
-   "end": 790.34,
+   "start": 777.34,
+   "end": 793.46,
    "show": "注意：ファイルを持ち出されると中身がまるごと流出 → 保存場所の保護が大切",
    "part": "news"
   },
   {
-   "start": 790.69,
-   "end": 806.73,
+   "start": 793.81,
+   "end": 809.85,
    "show": "まとめ：VM＝ファイルの集まり／仮想ディスク＝中身／設定ファイル＝設計図／だからコピー・移動ができる",
    "part": "news"
   },
   {
-   "start": 807.63,
-   "end": 831.79,
+   "start": 810.75,
+   "end": 835.43,
    "show": "場面：障害の第一報。原因は不明でも「何が起きているか」「いつからか」を伝える",
    "part": "news"
   },
   {
-   "start": 832.14,
-   "end": 833.82,
+   "start": 835.78,
+   "end": 837.46,
    "show": "フレーズ①",
    "part": "news"
   },
   {
-   "start": 834.17,
-   "end": 836.32,
+   "start": 837.81,
+   "end": 839.96,
    "show": "We are seeing errors on the login page.（ログイン画面でエラーが出ています）",
    "part": "news"
   },
   {
-   "start": 836.67,
-   "end": 859.27,
+   "start": 840.31,
+   "end": 863.43,
    "show": "We are seeing ＝ 〜が起きています（今まさに見えている異常）／errors on the login page ＝ ログイン画面でのエラー",
    "part": "news"
   },
   {
-   "start": 859.62,
-   "end": 861.26,
+   "start": 863.78,
+   "end": 865.42,
    "show": "フレーズ②",
    "part": "news"
   },
   {
-   "start": 861.61,
-   "end": 863.41,
+   "start": 865.77,
+   "end": 867.57,
    "show": "It started at 3 p.m.（午後3時に始まりました）",
    "part": "news"
   },
   {
-   "start": 863.76,
-   "end": 883.28,
+   "start": 867.92,
+   "end": 887.44,
    "show": "It started at 〜 ＝ 〜時に始まった／時刻の前に at／3 p.m. ＝ 午後3時",
    "part": "news"
   },
   {
-   "start": 883.63,
-   "end": 885.23,
+   "start": 887.79,
+   "end": 889.39,
    "show": "フレーズ③",
    "part": "news"
   },
   {
-   "start": 885.58,
-   "end": 887.05,
+   "start": 889.74,
+   "end": 891.21,
    "show": "We are investigating now.（今、調査中です）",
    "part": "news"
   },
   {
-   "start": 887.4,
-   "end": 905.4,
+   "start": 891.56,
+   "end": 909.48,
    "show": "We are investigating ＝ 調査しています／now ＝ 今まさに",
    "part": "news"
   },
   {
-   "start": 905.75,
-   "end": 908.83,
+   "start": 909.83,
+   "end": 912.91,
    "show": "会話例",
    "part": "news"
   },
   {
-   "start": 909.18,
-   "end": 910.16,
+   "start": 913.26,
+   "end": 914.24,
    "show": "What's happening?（何が起きているの？）",
    "part": "news"
   },
   {
-   "start": 910.51,
-   "end": 914.61,
+   "start": 914.59,
+   "end": 918.69,
    "show": "We are seeing errors on the login page. It started at 3 p.m.（ログイン画面でエラーが出ています。午後3時に始まりました）",
    "part": "news"
   },
   {
-   "start": 914.96,
-   "end": 916.17,
+   "start": 919.04,
+   "end": 920.25,
    "show": "Are you looking into it?（調査しているの？）",
    "part": "news"
   },
   {
-   "start": 916.52,
-   "end": 918.42,
+   "start": 920.6,
+   "end": 922.5,
    "show": "Yes, we are investigating now.（はい、今、調査中です）",
    "part": "news"
   },
   {
-   "start": 918.77,
-   "end": 932.33,
+   "start": 922.85,
+   "end": 936.41,
    "show": "日本語訳：何が起きているの？→ログイン画面でエラー、午後3時から→調査中？→はい、今調査中です",
    "part": "news"
   },
   {
-   "start": 932.68,
-   "end": 935.68,
+   "start": 936.76,
+   "end": 939.76,
    "show": "もう一度",
    "part": "news"
   },
   {
-   "start": 936.03,
-   "end": 941.96,
+   "start": 940.11,
+   "end": 946.04,
    "show": "We are seeing errors on the login page. / It started at 3 p.m. / We are investigating now.",
    "part": "news"
   },
   {
-   "start": 942.31,
-   "end": 963.35,
+   "start": 946.39,
+   "end": 967.15,
    "show": "まとめ：第一報は原因を断定しない。「何が（We are seeing）」「いつから（It started at）」「対応中（We are investigating）」",
    "part": "news"
   },
   {
-   "start": 964.25,
-   "end": 976.89,
+   "start": 968.05,
+   "end": 980.69,
    "show": "今日の注目：楽天証券の情報漏えい第2報",
    "part": "closing"
   },
   {
-   "start": 977.24,
-   "end": 988.92,
+   "start": 981.04,
+   "end": 992.72,
    "show": "次回予告：仮想基盤 #4「従来の3階層構成」",
    "part": "closing"
   },
   {
-   "start": 989.27,
-   "end": 994.51,
+   "start": 993.07,
+   "end": 998.31,
    "show": "いんふらじお、また明日",
    "part": "closing"
   }
@@ -803,51 +803,51 @@
    "kind": "opening",
    "index": 0,
    "start": 0.0,
-   "end": 41.1
+   "end": 41.3
   },
   {
    "kind": "news",
    "index": 0,
-   "start": 42.0,
-   "end": 224.8
+   "start": 42.2,
+   "end": 224.96
   },
   {
    "kind": "news",
    "index": 1,
-   "start": 225.7,
-   "end": 366.64
+   "start": 225.86,
+   "end": 366.52
   },
   {
    "kind": "news",
    "index": 2,
-   "start": 367.54,
-   "end": 493.93
+   "start": 367.42,
+   "end": 495.09
   },
   {
    "kind": "news",
    "index": 3,
-   "start": 494.83,
-   "end": 597.1
+   "start": 495.99,
+   "end": 598.58
   },
   {
    "kind": "news",
    "index": 4,
-   "start": 598.0,
-   "end": 806.73
+   "start": 599.48,
+   "end": 809.85
   },
   {
    "kind": "news",
    "index": 5,
-   "start": 807.63,
-   "end": 963.35
+   "start": 810.75,
+   "end": 967.15
   },
   {
    "kind": "closing",
    "index": 0,
-   "start": 964.25,
-   "end": 994.51
+   "start": 968.05,
+   "end": 998.31
   }
  ],
- "made_at": "2026-11-26T07:18:12+09:00",
+ "made_at": "2026-11-29T20:06:17+09:00",
  "engine": "irodori"
 }

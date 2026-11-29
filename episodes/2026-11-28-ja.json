@@ -423,7 +423,7 @@
   }
  ],
  "highlight": 2,
- "seconds": 1112.2,
+ "seconds": 1107.88,
  "lines_timed": [
   {
    "start": 0.0,
@@ -439,403 +439,403 @@
   },
   {
    "start": 16.34,
-   "end": 39.74,
+   "end": 40.18,
    "show": "ニュース4本／学習：3階層の困りごと／英語：会議の相づちと切り返し",
    "part": "opening"
   },
   {
-   "start": 40.64,
-   "end": 61.84,
+   "start": 41.08,
+   "end": 62.2,
    "show": "バンダイナムコ×CJ ENM、次世代バーチャルアイドルのサバイバルプロジェクト始動",
    "part": "news"
   },
   {
-   "start": 62.19,
-   "end": 84.15,
+   "start": 62.55,
+   "end": 84.83,
    "show": "「Mnet」初のバーチャルアイドルサバイバル番組。2028年放送予定",
    "part": "news"
   },
   {
-   "start": 84.5,
-   "end": 103.34,
+   "start": 85.18,
+   "end": 104.54,
    "show": "課題や競争に挑みながら成長し、デビューを目指す物語",
    "part": "news"
   },
   {
-   "start": 103.69,
-   "end": 125.49,
+   "start": 104.89,
+   "end": 126.77,
    "show": "バンナムの強み：IPプロデュース力、CG表現、xRライブなどの知見",
    "part": "news"
   },
   {
-   "start": 125.84,
-   "end": 142.64,
+   "start": 127.12,
+   "end": 143.92,
    "show": "CJ ENM：「PRODUCE 101 JAPAN」など。11月27日からグローバルオーディション",
    "part": "news"
   },
   {
-   "start": 142.99,
-   "end": 151.95,
+   "start": 144.27,
+   "end": 153.23,
    "show": "ゲームのCG技術×サバイバル番組のノウハウ",
    "part": "news"
   },
   {
-   "start": 152.85,
-   "end": 170.13,
+   "start": 154.13,
+   "end": 171.41,
    "show": "ソフトバンク「Infrinia AI Cloud OS」がKubernetesの認証2つを取得",
    "part": "news"
   },
   {
-   "start": 170.48,
-   "end": 197.52,
+   "start": 171.76,
+   "end": 197.76,
    "show": "CNCFの「Kubernetes Conformance」「Kubernetes AI Conformance」。日本企業の製品で初（2026年9月11日時点）",
    "part": "news"
   },
   {
-   "start": 197.87,
-   "end": 217.67,
+   "start": 198.11,
+   "end": 218.15,
    "show": "標準仕様への準拠／AI・機械学習ワークロードを安定・一貫して動かす共通基準への準拠",
    "part": "news"
   },
   {
-   "start": 218.02,
-   "end": 244.34,
+   "start": 218.5,
+   "end": 244.94,
    "show": "ポータビリティー（移行容易性）と相互運用性が向上 → グローバル展開へ",
    "part": "news"
   },
   {
-   "start": 244.69,
-   "end": 277.21,
+   "start": 245.29,
+   "end": 272.73,
    "show": "GPU・Kubernetes・AIワークロードを一元管理。KaaS（マルチテナント）とInf-aaS（LLM推論API）を構築可能",
    "part": "news"
   },
   {
-   "start": 277.56,
-   "end": 297.64,
+   "start": 273.08,
+   "end": 293.52,
    "show": "2026年9月CNCFにSilver Memberとして参画。「AIデータセンター GPUクラウド」に搭載",
    "part": "news"
   },
   {
-   "start": 298.54,
-   "end": 326.66,
+   "start": 294.42,
+   "end": 321.26,
    "show": "Broadcom、VMware vCenter・ESX（旧ESXi）などの脆弱性23件を修正（VMSA-2026-0011）",
    "part": "news"
   },
   {
-   "start": 327.01,
-   "end": 337.09,
+   "start": 321.61,
+   "end": 331.69,
    "show": "うち4件がCritical（緊急）。回避策なし",
    "part": "news"
   },
   {
-   "start": 337.44,
-   "end": 353.92,
+   "start": 332.04,
+   "end": 348.52,
    "show": "①Directory Serviceの認証回避（CVE-2026-123903）：vCenterに影響",
    "part": "news"
   },
   {
-   "start": 354.27,
-   "end": 369.47,
+   "start": 348.87,
+   "end": 364.07,
    "show": "②③I/Oフィルター（CVE-2026-123910／123911）：ESXホスト上で任意コード実行の恐れ",
    "part": "news"
   },
   {
-   "start": 369.82,
-   "end": 383.98,
+   "start": 364.42,
+   "end": 378.58,
    "show": "④XHCI（CVE-2026-123912）：Workstation／Fusionで9.3、ESXで8.5",
    "part": "news"
   },
   {
-   "start": 384.33,
-   "end": 409.65,
+   "start": 378.93,
+   "end": 404.01,
    "show": "修正版：vCenter／ESX 8.0 U3m、9.0.2エクスプレスパッチ、9.1.2。VMware Tools 12.5.6／13.1.10。7.0系は延長サポート契約者のみ",
    "part": "news"
   },
   {
-   "start": 410.0,
-   "end": 427.32,
+   "start": 404.36,
+   "end": 421.68,
    "show": "Quick Patch／Live Patch対象外 → ESXホストの再起動が必要。ITILの「緊急変更」として扱うよう要請",
    "part": "news"
   },
   {
-   "start": 427.67,
-   "end": 447.47,
+   "start": 422.03,
+   "end": 441.63,
    "show": "NSX、VCF Operations、VCF Automationは影響なし。悪用確認の記載なし（11/27 7:50時点）",
    "part": "news"
   },
   {
-   "start": 447.82,
-   "end": 462.58,
+   "start": 441.98,
+   "end": 456.74,
    "show": "同記事ではTomcat、Drupal core、Firefox 161の更新情報も",
    "part": "news"
   },
   {
-   "start": 463.48,
-   "end": 486.72,
+   "start": 457.64,
+   "end": 480.48,
    "show": "NVIDIA、東南アジア4カ国へのサーバー出荷停止を指示と報道（FT・WSJ）",
    "part": "news"
   },
   {
-   "start": 487.07,
-   "end": 508.91,
+   "start": 480.83,
+   "end": 502.67,
    "show": "対象：シンガポール、マレーシア、インドネシア、タイ。DELLやSupermicroに通知と報道",
    "part": "news"
   },
   {
-   "start": 509.26,
-   "end": 526.86,
+   "start": 503.02,
+   "end": 520.66,
    "show": "一時的な措置かは不明。公式コメントは未確認",
    "part": "news"
   },
   {
-   "start": 527.21,
-   "end": 557.21,
+   "start": 521.01,
+   "end": 548.97,
    "show": "米商務省BISの新規則（11/16発表、11/19施行）：5カ国への先端半導体の輸出・再輸出・国内移転に許可が必要",
    "part": "news"
   },
   {
-   "start": 557.56,
-   "end": 577.16,
+   "start": 549.32,
+   "end": 568.92,
    "show": "狙い：中国企業がGPUを遠隔で借りる「抜け道」をふさぐ",
    "part": "news"
   },
   {
-   "start": 577.51,
-   "end": 597.51,
+   "start": 569.27,
+   "end": 590.31,
    "show": "シンガポールのAolani、5億ドル（約800億円）規模の信用供与を失ったと報道",
    "part": "news"
   },
   {
-   "start": 598.41,
-   "end": 621.49,
+   "start": 591.21,
+   "end": 615.13,
    "show": "前回の復習：3階層構成＝サーバー（調理台）・ストレージ（倉庫）・ネットワーク（通路）が別々の箱",
    "part": "news"
   },
   {
-   "start": 621.84,
-   "end": 638.8,
+   "start": 615.48,
+   "end": 632.44,
    "show": "共有ストレージ：たくさんのサーバーが1つの大きな保存場所を一緒に使う",
    "part": "news"
   },
   {
-   "start": 639.15,
-   "end": 655.75,
+   "start": 632.79,
+   "end": 649.39,
    "show": "今日のテーマ：3階層の困りごと（増やすとき／更新するとき／ふだんの管理）",
    "part": "news"
   },
   {
-   "start": 656.1,
-   "end": 678.66,
+   "start": 649.74,
+   "end": 672.46,
    "show": "たとえ：調理台を1台増やすと、通路や倉庫の見直しも必要に",
    "part": "news"
   },
   {
-   "start": 679.01,
-   "end": 702.53,
+   "start": 672.81,
+   "end": 696.57,
    "show": "1つ追加すると設定更新の範囲が広い。共有ストレージは拡張を想定していないことも多い",
    "part": "news"
   },
   {
-   "start": 702.88,
-   "end": 721.24,
+   "start": 696.92,
+   "end": 715.28,
    "show": "「一度作ったら変更しない」か「高額でも拡張する」かの二択",
    "part": "news"
   },
   {
-   "start": 721.59,
-   "end": 742.19,
+   "start": 715.63,
+   "end": 737.11,
    "show": "共有ストレージの制御部分は2重化が一般的",
    "part": "news"
   },
   {
-   "start": 742.54,
-   "end": 766.54,
+   "start": 737.46,
+   "end": 761.7,
    "show": "たとえ：入り口を片方ずつ工事 → 営業は続くが、取りに行ける人は半分",
    "part": "news"
   },
   {
-   "start": 766.89,
-   "end": 793.97,
+   "start": 762.05,
+   "end": 789.29,
    "show": "片方ずつ更新すれば業務は継続。ただし作業中の性能は単純計算で半分 → 負荷への考慮が重要",
    "part": "news"
   },
   {
-   "start": 794.32,
-   "end": 818.16,
+   "start": 789.64,
+   "end": 813.8,
    "show": "たとえ：調理台・倉庫・通路で担当チームがばらばら → 全体が見えにくい",
    "part": "news"
   },
   {
-   "start": 818.51,
-   "end": 835.19,
+   "start": 814.15,
+   "end": 830.83,
    "show": "箱ごとに担当や管理の仕方が分かれる",
    "part": "news"
   },
   {
-   "start": 835.54,
-   "end": 856.9,
+   "start": 831.18,
+   "end": 852.26,
    "show": "今日の用語：サイロ化＝箱ごとに管理が分かれ、全体が見えにくくなること",
    "part": "news"
   },
   {
-   "start": 857.25,
-   "end": 867.29,
+   "start": 852.61,
+   "end": 862.65,
    "show": "困りごとの原因を整理するのに役立つ言葉",
    "part": "news"
   },
   {
-   "start": 867.64,
-   "end": 883.84,
+   "start": 863.0,
+   "end": 879.2,
    "show": "まとめ：増やすと手直しが広い／更新中は性能半分／管理はサイロ化しやすい",
    "part": "news"
   },
   {
-   "start": 884.19,
-   "end": 902.79,
+   "start": 879.55,
+   "end": 897.99,
    "show": "次回予告：HCIの考え方（シンプル／増やしやすい）",
    "part": "news"
   },
   {
-   "start": 903.69,
-   "end": 925.89,
+   "start": 898.89,
+   "end": 921.61,
    "show": "今日の場面：会議での相づちと、話に加わるひと言",
    "part": "news"
   },
   {
-   "start": 926.24,
-   "end": 927.29,
+   "start": 921.96,
+   "end": 923.01,
    "show": "That makes sense.（なるほど、その通りですね）",
    "part": "news"
   },
   {
-   "start": 927.64,
-   "end": 952.2,
+   "start": 923.36,
+   "end": 947.88,
    "show": "that＝相手の言った内容／makes sense＝筋が通る",
    "part": "news"
   },
   {
-   "start": 952.55,
-   "end": 953.33,
+   "start": 948.23,
+   "end": 949.01,
    "show": "I see.（なるほど、分かりました）",
    "part": "news"
   },
   {
-   "start": 953.68,
-   "end": 977.64,
+   "start": 949.36,
+   "end": 974.84,
    "show": "see＝「理解する」。That makes sense. と組み合わせると自然",
    "part": "news"
   },
   {
-   "start": 977.99,
-   "end": 979.3,
+   "start": 975.19,
+   "end": 976.5,
    "show": "Could I add something here?（ここで一言加えてもいいですか）",
    "part": "news"
   },
   {
-   "start": 979.65,
-   "end": 1008.53,
+   "start": 976.85,
+   "end": 1004.21,
    "show": "Could I 〜?＝丁寧に許可を求める／add something＝何かを付け加える／here＝この場面で",
    "part": "news"
   },
   {
-   "start": 1008.88,
-   "end": 1016.0,
+   "start": 1004.56,
+   "end": 1011.68,
    "show": "会話例：メンテナンスの時間枠を決める会議",
    "part": "news"
   },
   {
-   "start": 1016.35,
-   "end": 1020.27,
+   "start": 1012.03,
+   "end": 1015.95,
    "show": "A: We should move the maintenance window to Friday night. It's quieter then.",
    "part": "news"
   },
   {
-   "start": 1020.62,
-   "end": 1027.46,
+   "start": 1016.3,
+   "end": 1023.14,
    "show": "（メンテナンスの時間枠を金曜の夜に移すべきです。そのほうが静かですから）",
    "part": "news"
   },
   {
-   "start": 1027.81,
-   "end": 1029.37,
+   "start": 1023.49,
+   "end": 1025.05,
    "show": "B: That makes sense. I see.",
    "part": "news"
   },
   {
-   "start": 1029.72,
-   "end": 1033.8,
+   "start": 1025.4,
+   "end": 1029.48,
    "show": "（なるほど、その通りですね。分かりました）",
    "part": "news"
   },
   {
-   "start": 1034.15,
-   "end": 1037.43,
+   "start": 1029.83,
+   "end": 1033.11,
    "show": "A: Could I add something here? We should tell the users by Wednesday.",
    "part": "news"
   },
   {
-   "start": 1037.78,
-   "end": 1044.58,
+   "start": 1033.46,
+   "end": 1040.26,
    "show": "（ここで一言いいですか。水曜日までに利用者へ知らせるべきです）",
    "part": "news"
   },
   {
-   "start": 1044.93,
-   "end": 1046.41,
+   "start": 1040.61,
+   "end": 1042.09,
    "show": "B: Good point. Let's do that.",
    "part": "news"
   },
   {
-   "start": 1046.76,
-   "end": 1049.4,
+   "start": 1042.44,
+   "end": 1045.08,
    "show": "（いい指摘ですね。そうしましょう）",
    "part": "news"
   },
   {
-   "start": 1049.75,
-   "end": 1054.03,
+   "start": 1045.43,
+   "end": 1049.71,
    "show": "もう一度フレーズを確認",
    "part": "news"
   },
   {
-   "start": 1054.38,
-   "end": 1055.42,
+   "start": 1050.06,
+   "end": 1051.1,
    "show": "That makes sense.（なるほど、その通りですね）",
    "part": "news"
   },
   {
-   "start": 1055.77,
-   "end": 1056.56,
+   "start": 1051.45,
+   "end": 1052.24,
    "show": "I see.（なるほど、分かりました）",
    "part": "news"
   },
   {
-   "start": 1056.91,
-   "end": 1058.21,
+   "start": 1052.59,
+   "end": 1053.89,
    "show": "Could I add something here?（ここで一言加えてもいいですか）",
    "part": "news"
   },
   {
-   "start": 1058.56,
-   "end": 1076.72,
+   "start": 1054.24,
+   "end": 1072.4,
    "show": "まとめ：納得→That makes sense.／理解→I see.／発言したい→Could I add something here?",
    "part": "news"
   },
   {
-   "start": 1077.62,
-   "end": 1093.78,
+   "start": 1073.3,
+   "end": 1089.46,
    "show": "今日の注目：VMware vCenter／ESXの脆弱性23件（Critical 4件、再起動が必要）",
    "part": "closing"
   },
   {
-   "start": 1094.13,
-   "end": 1106.77,
+   "start": 1089.81,
+   "end": 1102.45,
    "show": "次回の学習：仮想基盤 #6「HCIの考え方」",
    "part": "closing"
   },
   {
-   "start": 1107.12,
-   "end": 1112.2,
+   "start": 1102.8,
+   "end": 1107.88,
    "show": "いんふらじお、また次回！",
    "part": "closing"
   }
@@ -845,51 +845,51 @@
    "kind": "opening",
    "index": 0,
    "start": 0.0,
-   "end": 39.74
+   "end": 40.18
   },
   {
    "kind": "news",
    "index": 0,
-   "start": 40.64,
-   "end": 151.95
+   "start": 41.08,
+   "end": 153.23
   },
   {
    "kind": "news",
    "index": 1,
-   "start": 152.85,
-   "end": 297.64
+   "start": 154.13,
+   "end": 293.52
   },
   {
    "kind": "news",
    "index": 2,
-   "start": 298.54,
-   "end": 462.58
+   "start": 294.42,
+   "end": 456.74
   },
   {
    "kind": "news",
    "index": 3,
-   "start": 463.48,
-   "end": 597.51
+   "start": 457.64,
+   "end": 590.31
   },
   {
    "kind": "news",
    "index": 4,
-   "start": 598.41,
-   "end": 902.79
+   "start": 591.21,
+   "end": 897.99
   },
   {
    "kind": "news",
    "index": 5,
-   "start": 903.69,
-   "end": 1076.72
+   "start": 898.89,
+   "end": 1072.4
   },
   {
    "kind": "closing",
    "index": 0,
-   "start": 1077.62,
-   "end": 1112.2
+   "start": 1073.3,
+   "end": 1107.88
   }
  ],
- "made_at": "2026-11-28T07:25:35+09:00",
+ "made_at": "2026-11-29T20:45:31+09:00",
  "engine": "irodori"
 }

@@ -24,42 +24,42 @@
   "date": "2026-11-24",
   "ja": {
    "title": "vCenterの認証回避がゼロデイ悪用、仮想化の基本から再スタート",
-   "seconds": 864.62
+   "seconds": 870.18
   }
  },
  {
   "date": "2026-11-25",
   "ja": {
    "title": "JAXAに不正アクセス、Chromeに最高深刻度の脆弱性／ハイパーバイザーの役割",
-   "seconds": 946.08
+   "seconds": 944.48
   }
  },
  {
   "date": "2026-11-26",
   "ja": {
    "title": "楽天証券の漏えい第2報／CrowdStrikeがZscaler買収へ／仮想マシンの正体",
-   "seconds": 994.51
+   "seconds": 998.31
   }
  },
  {
   "date": "2026-11-27",
   "ja": {
    "title": "悪用が続く管理ツールの脆弱性と、3つの箱に分かれた時代",
-   "seconds": 1079.98
+   "seconds": 1076.54
   }
  },
  {
   "date": "2026-11-28",
   "ja": {
    "title": "VMwareに「緊急」4件を含む脆弱性23件、ソフトバンクがKubernetes認証を日本初取得",
-   "seconds": 1112.2
+   "seconds": 1107.88
   }
  },
  {
   "date": "2026-11-29",
   "ja": {
    "title": "PAN-OSの悪用済み脆弱性Fragnesiaを修正、日経はKARTE経由で約540万件が漏えい",
-   "seconds": 1039.42
+   "seconds": 1035.66
   }
  }
 ]
