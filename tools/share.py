@@ -203,7 +203,7 @@ def main():
         if cj.get("base"): char = Image.open(os.path.join(root, os.path.dirname(pack), cj["base"])).convert("RGBA")
     os.makedirs(os.path.join(root, "share"), exist_ok=True)
     made, newest = 0, None
-    for entry in json.load(open(os.path.join(root, station.get("episodes", "episodes.json")))):   # newest first
+    for entry in reversed(json.load(open(os.path.join(root, station.get("episodes", "episodes.json"))))):   # newest first (episodes.json is oldest-first)
         date = entry["date"]
         langs = [k for k in entry if k != "date" and isinstance(entry[k], dict)] or [None]
         for lang in langs:
