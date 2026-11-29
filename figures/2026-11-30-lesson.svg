@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#ffd028"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="675" rx="12" fill="#171a26"/>
+
+  <!-- タイトル -->
+  <text x="40" y="70" font-size="44" font-weight="bold" fill="#e8eaf2"><tspan fill="#ffd028">Nutanix</tspan> ＝ HCIを製品にした会社</text>
+  <text x="790" y="70" font-size="28" fill="#e8eaf2" opacity="0.75">（ニュータニックス）</text>
+
+  <!-- 左列見出し -->
+  <text x="40" y="138" font-size="28" font-weight="bold" fill="#ffd028">必要な仕組み</text>
+  <text x="460" y="138" font-size="28" font-weight="bold" fill="#ffd028">Nutanixが一式で届ける</text>
+
+  <!-- 必要な仕組み（タグ） -->
+  <g font-size="28" fill="#e8eaf2">
+    <rect x="40" y="155" width="340" height="56" rx="8" fill="#232838" stroke="#e8eaf2" stroke-opacity="0.4"/>
+    <text x="60" y="193">全体を見渡す管理表</text>
+    <rect x="40" y="235" width="340" height="56" rx="8" fill="#232838" stroke="#e8eaf2" stroke-opacity="0.4"/>
+    <text x="60" y="273">仕事を割り振る</text>
+    <rect x="40" y="315" width="340" height="56" rx="8" fill="#232838" stroke="#e8eaf2" stroke-opacity="0.4"/>
+    <text x="60" y="353">冷蔵庫をまとめる</text>
+  </g>
+
+  <!-- 対応矢印 -->
+  <g stroke="#ffd028" stroke-width="4" marker-end="url(#ah)">
+    <line x1="388" y1="183" x2="452" y2="183"/>
+    <line x1="388" y1="263" x2="452" y2="263"/>
+    <line x1="388" y1="343" x2="452" y2="343"/>
+  </g>
+
+  <!-- ソフトウェア層 -->
+  <g font-size="30" fill="#e8eaf2">
+    <rect x="460" y="155" width="540" height="56" rx="8" fill="#2b3350" stroke="#ffd028" stroke-width="2"/>
+    <text x="480" y="194"><tspan fill="#ffd028" font-weight="bold">Prism</tspan>　管理画面</text>
+    <rect x="460" y="235" width="540" height="56" rx="8" fill="#2b3350" stroke="#ffd028" stroke-width="2"/>
+    <text x="480" y="274"><tspan fill="#ffd028" font-weight="bold">AHV</tspan>　ハイパーバイザー</text>
+    <rect x="460" y="315" width="540" height="56" rx="8" fill="#2b3350" stroke="#ffd028" stroke-width="2"/>
+    <text x="480" y="354"><tspan fill="#ffd028" font-weight="bold">AOS</tspan>　土台のOS</text>
+  </g>
+
+  <!-- 1つのソフトウェア（かっこ） -->
+  <path d="M1015,158 Q1032,158 1032,175 L1032,250 Q1032,263 1045,263 Q1032,263 1032,276 L1032,351 Q1032,368 1015,368" fill="none" stroke="#ffd028" stroke-width="3"/>
+  <g font-size="28" fill="#e8eaf2">
+    <text x="1055" y="215">1つの</text>
+    <text x="1055" y="250">ソフト</text>
+    <text x="1055" y="285">ウェア</text>
+    <text x="1055" y="320">として</text>
+  </g>
+
+  <!-- サーバー層ラベル -->
+  <text x="40" y="440" font-size="30" font-weight="bold" fill="#e8eaf2">汎用サーバー</text>
+  <text x="40" y="485" font-size="28" fill="#e8eaf2" opacity="0.8">＝冷蔵庫付き調理台</text>
+
+  <!-- サーバー（冷蔵庫付き調理台）×3 -->
+  <g stroke="#e8eaf2" stroke-width="2" fill="none">
+    <g>
+      <rect x="460" y="395" width="160" height="110" rx="8" fill="#232838"/>
+      <rect x="472" y="405" width="50" height="90" rx="4" fill="#3a4466"/>
+      <line x1="472" y1="440" x2="522" y2="440"/>
+      <line x1="514" y1="415" x2="514" y2="432"/>
+      <rect x="532" y="440" width="78" height="14" fill="#e8eaf2"/>
+      <line x1="540" y1="454" x2="540" y2="495"/>
+      <line x1="602" y1="454" x2="602" y2="495"/>
+    </g>
+    <g>
+      <rect x="640" y="395" width="160" height="110" rx="8" fill="#232838"/>
+      <rect x="652" y="405" width="50" height="90" rx="4" fill="#3a4466"/>
+      <line x1="652" y1="440" x2="702" y2="440"/>
+      <line x1="694" y1="415" x2="694" y2="432"/>
+      <rect x="712" y="440" width="78" height="14" fill="#e8eaf2"/>
+      <line x1="720" y1="454" x2="720" y2="495"/>
+      <line x1="782" y1="454" x2="782" y2="495"/>
+    </g>
+    <g>
+      <rect x="820" y="395" width="160" height="110" rx="8" fill="#232838"/>
+      <rect x="832" y="405" width="50" height="90" rx="4" fill="#3a4466"/>
+      <line x1="832" y1="440" x2="882" y2="440"/>
+      <line x1="874" y1="415" x2="874" y2="432"/>
+      <rect x="892" y="440" width="78" height="14" fill="#e8eaf2"/>
+      <line x1="900" y1="454" x2="900" y2="495"/>
+      <line x1="962" y1="454" x2="962" y2="495"/>
+    </g>
+    <!-- 横に足す -->
+    <rect x="1000" y="395" width="160" height="110" rx="8" stroke-dasharray="8 6" stroke="#ffd028"/>
+  </g>
+  <text x="1080" y="445" font-size="40" font-weight="bold" fill="#ffd028" text-anchor="middle">＋</text>
+  <text x="1080" y="488" font-size="28" fill="#ffd028" text-anchor="middle">横に足す</text>
+
+  <!-- 下段：なぜ必要？ -->
+  <rect x="40" y="535" width="550" height="115" rx="10" fill="#232838" stroke="#e5484d" stroke-width="2"/>
+  <text x="62" y="580" font-size="28" fill="#e8eaf2">専用ストレージ・SANスイッチ</text>
+  <line x1="58" y1="570" x2="440" y2="570" stroke="#e5484d" stroke-width="4"/>
+  <text x="62" y="628" font-size="28" fill="#e8eaf2"><tspan fill="#e5484d" font-weight="bold">不要</tspan> → ラックが単純に</text>
+
+  <!-- 下段：背景 -->
+  <rect x="610" y="535" width="550" height="115" rx="10" fill="#232838" stroke="#e8eaf2" stroke-opacity="0.4" stroke-width="2"/>
+  <text x="632" y="580" font-size="28" fill="#e8eaf2">背景：VMwareのライセンス変更</text>
+  <text x="632" y="628" font-size="28" fill="#e8eaf2">→ <tspan fill="#ffd028">移行先として注目</tspan></text>
+</svg>
