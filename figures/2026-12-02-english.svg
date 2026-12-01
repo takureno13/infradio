@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="sans-serif">
+  <rect x="0" y="0" width="1200" height="675" rx="12" ry="12" fill="#171a26"/>
+
+  <text x="60" y="56" font-size="22" fill="#9aa0ae">いんふらじお｜今日の英語（root cause / workaround）</text>
+  <text x="60" y="108" font-size="42" font-weight="bold" fill="#ffd028">障害報告：原因と対策を伝える</text>
+  <text x="60" y="146" font-size="22" fill="#9aa0ae">原因 → 相手が安心 ｜ 回避策 → 相手が次の行動を分かる</text>
+  <line x1="60" y1="172" x2="1140" y2="172" stroke="#3a4058" stroke-width="2"/>
+
+  <text x="60" y="242" font-size="36" font-weight="bold" fill="#ffd028">①</text>
+  <text x="115" y="242" font-size="44" font-weight="bold" fill="#e8eaf2">The root cause is / a disk failure.</text>
+  <text x="115" y="284" font-size="26" fill="#9aa0ae">根本原因はディスクの故障です　｜　root cause＝根本原因</text>
+  <line x1="60" y1="322" x2="1140" y2="322" stroke="#2a2f42" stroke-width="1.5"/>
+
+  <text x="60" y="400" font-size="36" font-weight="bold" fill="#ffd028">②</text>
+  <text x="115" y="400" font-size="44" font-weight="bold" fill="#e8eaf2">As a workaround, please use the backup server.</text>
+  <text x="115" y="442" font-size="26" fill="#9aa0ae">回避策として、バックアップサーバーを使ってください</text>
+  <line x1="60" y1="480" x2="1140" y2="480" stroke="#2a2f42" stroke-width="1.5"/>
+
+  <text x="60" y="558" font-size="36" font-weight="bold" fill="#ffd028">③</text>
+  <text x="115" y="558" font-size="44" font-weight="bold" fill="#e8eaf2">We have applied / a temporary fix.</text>
+  <text x="115" y="600" font-size="26" fill="#9aa0ae">一時的な修正を適用しました（根本対応はこのあと）</text>
+</svg>
