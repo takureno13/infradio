@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ffd028"/>
+    </marker>
+  </defs>
+
+  <!-- 背景 -->
+  <rect x="0" y="0" width="1200" height="675" rx="12" fill="#171a26"/>
+
+  <!-- 見出し -->
+  <text x="600" y="62" text-anchor="middle" font-size="44" font-weight="bold" fill="#e8eaf2">仮想基盤 #11　RF2とRF3</text>
+  <text x="600" y="108" text-anchor="middle" font-size="30" fill="#e8eaf2">食材（データ）を何台の冷蔵庫（サーバー）に置く？</text>
+
+  <!-- ===== 左：RF2 ===== -->
+  <rect x="30" y="128" width="560" height="422" rx="14" fill="none" stroke="#3a4060" stroke-width="3"/>
+  <text x="310" y="178" text-anchor="middle" font-size="40" font-weight="bold" fill="#e8eaf2"><tspan fill="#ffd028">RF2</tspan> ＝ 2台に保存</text>
+
+  <!-- 冷蔵庫 x3 -->
+  <g stroke="#e8eaf2" stroke-width="3" fill="#232839">
+    <rect x="124" y="205" width="84" height="150" rx="8"/>
+    <rect x="268" y="205" width="84" height="150" rx="8"/>
+    <rect x="412" y="205" width="84" height="150" rx="8"/>
+    <line x1="124" y1="245" x2="208" y2="245"/>
+    <line x1="268" y1="245" x2="352" y2="245"/>
+    <line x1="412" y1="245" x2="496" y2="245"/>
+  </g>
+  <g fill="#e8eaf2">
+    <rect x="194" y="218" width="6" height="18" rx="3"/>
+    <rect x="338" y="218" width="6" height="18" rx="3"/>
+    <rect x="482" y="218" width="6" height="18" rx="3"/>
+  </g>
+  <!-- 食材（データ） -->
+  <rect x="146" y="275" width="40" height="36" rx="6" fill="#ffd028"/>
+  <rect x="290" y="275" width="40" height="36" rx="6" fill="#ffd028"/>
+  <!-- 書き込み矢印 -->
+  <path d="M166 355 V382 H310 V364" fill="none" stroke="#ffd028" stroke-width="4" marker-end="url(#ah)"/>
+  <!-- 故障 -->
+  <g stroke="#e5484d" stroke-width="7" stroke-linecap="round">
+    <line x1="274" y1="215" x2="346" y2="345"/>
+    <line x1="346" y1="215" x2="274" y2="345"/>
+  </g>
+
+  <text x="310" y="425" text-anchor="middle" font-size="30" fill="#e8eaf2">1台こわれてもOK（最低3ノード）</text>
+  <!-- 容量バー -->
+  <rect x="70" y="445" width="480" height="42" rx="8" fill="#2c3146"/>
+  <rect x="70" y="445" width="240" height="42" rx="8" fill="#ffd028"/>
+  <text x="310" y="530" text-anchor="middle" font-size="30" fill="#e8eaf2">90TB → 使えるのは <tspan fill="#ffd028" font-weight="bold">約45TB</tspan></text>
+
+  <!-- ===== 右：RF3 ===== -->
+  <rect x="610" y="128" width="560" height="422" rx="14" fill="none" stroke="#3a4060" stroke-width="3"/>
+  <text x="890" y="178" text-anchor="middle" font-size="40" font-weight="bold" fill="#e8eaf2"><tspan fill="#ffd028">RF3</tspan> ＝ 3台に保存</text>
+
+  <!-- 冷蔵庫 x5 -->
+  <g stroke="#e8eaf2" stroke-width="3" fill="#232839">
+    <rect x="644" y="205" width="84" height="150" rx="8"/>
+    <rect x="746" y="205" width="84" height="150" rx="8"/>
+    <rect x="848" y="205" width="84" height="150" rx="8"/>
+    <rect x="950" y="205" width="84" height="150" rx="8"/>
+    <rect x="1052" y="205" width="84" height="150" rx="8"/>
+    <line x1="644" y1="245" x2="728" y2="245"/>
+    <line x1="746" y1="245" x2="830" y2="245"/>
+    <line x1="848" y1="245" x2="932" y2="245"/>
+    <line x1="950" y1="245" x2="1034" y2="245"/>
+    <line x1="1052" y1="245" x2="1136" y2="245"/>
+  </g>
+  <g fill="#e8eaf2">
+    <rect x="714" y="218" width="6" height="18" rx="3"/>
+    <rect x="816" y="218" width="6" height="18" rx="3"/>
+    <rect x="918" y="218" width="6" height="18" rx="3"/>
+    <rect x="1020" y="218" width="6" height="18" rx="3"/>
+    <rect x="1122" y="218" width="6" height="18" rx="3"/>
+  </g>
+  <!-- 食材（データ） -->
+  <rect x="666" y="275" width="40" height="36" rx="6" fill="#ffd028"/>
+  <rect x="768" y="275" width="40" height="36" rx="6" fill="#ffd028"/>
+  <rect x="870" y="275" width="40" height="36" rx="6" fill="#ffd028"/>
+  <!-- 書き込み矢印 -->
+  <path d="M686 355 V382 H890 V364" fill="none" stroke="#ffd028" stroke-width="4" marker-end="url(#ah)"/>
+  <path d="M788 382 V364" fill="none" stroke="#ffd028" stroke-width="4" marker-end="url(#ah)"/>
+  <!-- 故障 x2 -->
+  <g stroke="#e5484d" stroke-width="7" stroke-linecap="round">
+    <line x1="752" y1="215" x2="824" y2="345"/>
+    <line x1="824" y1="215" x2="752" y2="345"/>
+    <line x1="854" y1="215" x2="926" y2="345"/>
+    <line x1="926" y1="215" x2="854" y2="345"/>
+  </g>
+
+  <text x="890" y="425" text-anchor="middle" font-size="30" fill="#e8eaf2">2台同時故障OK（最低5ノード）</text>
+  <!-- 容量バー -->
+  <rect x="650" y="445" width="480" height="42" rx="8" fill="#2c3146"/>
+  <rect x="650" y="445" width="160" height="42" rx="8" fill="#ffd028"/>
+  <text x="890" y="530" text-anchor="middle" font-size="30" fill="#e8eaf2">90TB → 使えるのは <tspan fill="#ffd028" font-weight="bold">約30TB</tspan></text>
+
+  <!-- まとめ -->
+  <text x="600" y="598" text-anchor="middle" font-size="30" fill="#e8eaf2">ふだんはRF2／大事なデータはRF3（コンテナ単位で設定）</text>
+  <text x="600" y="648" text-anchor="middle" font-size="36" font-weight="bold" fill="#ffd028">コピーの数 ＝ 安全と容量のバランス</text>
+</svg>
