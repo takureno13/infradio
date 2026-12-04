@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="sans-serif">
+  <rect x="0" y="0" width="1200" height="675" rx="12" ry="12" fill="#171a26"/>
+
+  <!-- 見出し -->
+  <text x="60" y="58" font-size="22" fill="#9aa0ae">今日の英語</text>
+  <text x="60" y="108" font-size="42" font-weight="bold" fill="#ffd028">障害の進捗報告：調査中 → 原因特定 → 復旧</text>
+  <line x1="60" y1="134" x2="1140" y2="134" stroke="#ffd028" stroke-width="2" opacity="0.6"/>
+
+  <!-- フレーズ1 -->
+  <text x="60" y="205" font-size="24" font-weight="bold" fill="#ffd028">① 調査中</text>
+  <text x="230" y="208" font-size="46" font-weight="bold" fill="#e8eaf2">We're investigating / the issue.</text>
+  <text x="232" y="250" font-size="26" fill="#9aa0ae">問題を調査中です</text>
+  <line x1="60" y1="282" x2="1140" y2="282" stroke="#2e3346" stroke-width="2"/>
+
+  <!-- フレーズ2 -->
+  <text x="60" y="353" font-size="24" font-weight="bold" fill="#ffd028">② 原因特定</text>
+  <text x="230" y="356" font-size="46" font-weight="bold" fill="#e8eaf2">We've identified / the cause.</text>
+  <text x="232" y="398" font-size="26" fill="#9aa0ae">原因を特定しました</text>
+  <line x1="60" y1="430" x2="1140" y2="430" stroke="#2e3346" stroke-width="2"/>
+
+  <!-- フレーズ3 -->
+  <text x="60" y="501" font-size="24" font-weight="bold" fill="#ffd028">③ 復旧</text>
+  <text x="230" y="504" font-size="46" font-weight="bold" fill="#e8eaf2">The service is / back up / now.</text>
+  <text x="232" y="546" font-size="26" fill="#9aa0ae">サービスが復旧しました</text>
+  <line x1="60" y1="582" x2="1140" y2="582" stroke="#ffd028" stroke-width="2" opacity="0.6"/>
+
+  <!-- まとめ -->
+  <text x="60" y="630" font-size="24" fill="#9aa0ae">まとめ：</text>
+  <text x="160" y="630" font-size="26" fill="#e8eaf2">investigating → identified the cause → back up</text>
+</svg>

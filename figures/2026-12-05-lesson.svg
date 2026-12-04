@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="sans-serif">
+  <defs>
+    <marker id="ay" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ffd028"/>
+    </marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#e8eaf2"/>
+    </marker>
+  </defs>
+
+  <!-- 背景 -->
+  <rect x="0" y="0" width="1200" height="675" rx="12" fill="#171a26"/>
+
+  <!-- 見出し -->
+  <text x="60" y="68" font-size="42" font-weight="bold" fill="#e8eaf2">調理台が1台止まったら？</text>
+  <text x="1140" y="66" font-size="30" fill="#ffd028" text-anchor="end">HA＝別の台で自動再起動</text>
+
+  <!-- ===== 調理台A（停止） ===== -->
+  <g opacity="0.45">
+    <rect x="80" y="130" width="240" height="60" rx="30" fill="none" stroke="#e8eaf2" stroke-width="3" stroke-dasharray="10 8"/>
+    <text x="200" y="171" font-size="28" fill="#e8eaf2" text-anchor="middle">料理＝VM</text>
+    <rect x="60" y="200" width="280" height="22" rx="4" fill="#3a4160"/>
+    <rect x="70" y="222" width="260" height="158" rx="6" fill="#262b3d" stroke="#8a93b0" stroke-width="3"/>
+    <rect x="90" y="262" width="220" height="64" rx="8" fill="#3a4160" stroke="#8a93b0" stroke-width="2"/>
+    <text x="200" y="304" font-size="28" fill="#e8eaf2" text-anchor="middle">食材＝データ</text>
+  </g>
+  <line x1="80" y1="140" x2="320" y2="370" stroke="#e5484d" stroke-width="8" stroke-linecap="round"/>
+  <line x1="320" y1="140" x2="80" y2="370" stroke="#e5484d" stroke-width="8" stroke-linecap="round"/>
+  <text x="200" y="422" font-size="30" fill="#e5484d" text-anchor="middle" font-weight="bold">調理台A 停止</text>
+
+  <!-- ===== 調理台B（再起動先） ===== -->
+  <rect x="480" y="130" width="240" height="60" rx="30" fill="#2a2f45" stroke="#ffd028" stroke-width="3" stroke-dasharray="10 8"/>
+  <text x="600" y="171" font-size="28" fill="#ffd028" text-anchor="middle">料理＝VM</text>
+  <rect x="460" y="200" width="280" height="22" rx="4" fill="#3a4160"/>
+  <rect x="470" y="222" width="260" height="158" rx="6" fill="#262b3d" stroke="#8a93b0" stroke-width="3"/>
+  <rect x="490" y="262" width="220" height="64" rx="8" fill="#3a4160" stroke="#e8eaf2" stroke-width="2"/>
+  <text x="600" y="304" font-size="28" fill="#e8eaf2" text-anchor="middle">食材コピー</text>
+  <text x="600" y="422" font-size="30" fill="#e8eaf2" text-anchor="middle">調理台B</text>
+
+  <!-- ===== 調理台C（コピー作り直し先） ===== -->
+  <rect x="860" y="200" width="280" height="22" rx="4" fill="#3a4160"/>
+  <rect x="870" y="222" width="260" height="158" rx="6" fill="#262b3d" stroke="#8a93b0" stroke-width="3"/>
+  <rect x="890" y="262" width="220" height="64" rx="8" fill="none" stroke="#ffd028" stroke-width="3" stroke-dasharray="10 8"/>
+  <text x="1000" y="304" font-size="28" fill="#ffd028" text-anchor="middle">新しいコピー</text>
+  <text x="1000" y="422" font-size="30" fill="#e8eaf2" text-anchor="middle">調理台C</text>
+
+  <!-- 矢印：HAで自動再起動（A→B） -->
+  <path d="M300,128 Q400,84 470,128" fill="none" stroke="#ffd028" stroke-width="5" marker-end="url(#ay)"/>
+  <text x="385" y="112" font-size="28" fill="#ffd028" text-anchor="middle" font-weight="bold">HA</text>
+
+  <!-- 矢印：コピーを作り直す（B→C） -->
+  <line x1="714" y1="294" x2="880" y2="294" stroke="#ffd028" stroke-width="5" marker-end="url(#ay)"/>
+  <text x="800" y="270" font-size="28" fill="#ffd028" text-anchor="middle">作り直す</text>
+
+  <!-- 注意 -->
+  <rect x="160" y="450" width="880" height="56" rx="10" fill="none" stroke="#e5484d" stroke-width="3"/>
+  <text x="600" y="488" font-size="28" fill="#e8eaf2" text-anchor="middle"><tspan fill="#e5484d" font-weight="bold">注意</tspan>：HAは無停止ではない（再起動のあいだは使えない）</text>
+
+  <!-- まとめの流れ -->
+  <rect x="40" y="550" width="250" height="80" rx="10" fill="#262b3d" stroke="#e5484d" stroke-width="3"/>
+  <text x="165" y="600" font-size="28" fill="#e5484d" text-anchor="middle" font-weight="bold">① 止まる</text>
+
+  <line x1="294" y1="590" x2="326" y2="590" stroke="#e8eaf2" stroke-width="4" marker-end="url(#aw)"/>
+
+  <rect x="330" y="550" width="250" height="80" rx="10" fill="#262b3d" stroke="#8a93b0" stroke-width="3"/>
+  <text x="455" y="600" font-size="28" fill="#e8eaf2" text-anchor="middle">② コピーは残る</text>
+
+  <line x1="584" y1="590" x2="616" y2="590" stroke="#e8eaf2" stroke-width="4" marker-end="url(#aw)"/>
+
+  <rect x="620" y="550" width="250" height="80" rx="10" fill="#262b3d" stroke="#ffd028" stroke-width="3"/>
+  <text x="745" y="600" font-size="28" fill="#ffd028" text-anchor="middle" font-weight="bold">③ HAが再起動</text>
+
+  <line x1="874" y1="590" x2="906" y2="590" stroke="#e8eaf2" stroke-width="4" marker-end="url(#aw)"/>
+
+  <rect x="910" y="550" width="250" height="80" rx="10" fill="#262b3d" stroke="#8a93b0" stroke-width="3"/>
+  <text x="1035" y="600" font-size="28" fill="#e8eaf2" text-anchor="middle">④ コピー作り直し</text>
+</svg>

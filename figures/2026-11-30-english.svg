@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="sans-serif">
+  <rect x="0" y="0" width="1200" height="675" rx="12" ry="12" fill="#171a26"/>
+  <text x="60" y="56" font-size="24" fill="#9aa0ae">今日の英語：ベンダー問い合わせメールの型</text>
+  <text x="60" y="112" font-size="40" font-weight="bold" fill="#ffd028">ベンダーのサポート窓口へメールで問い合わせる</text>
+  <line x1="60" y1="140" x2="1140" y2="140" stroke="#3a3f55" stroke-width="2"/>
+  <text x="60" y="210" font-size="46" font-weight="bold" fill="#e8eaf2">I am writing / to ask about 〜.</text>
+  <text x="62" y="250" font-size="26" fill="#9aa0ae">〜についてお尋ねするためにご連絡しています</text>
+  <text x="60" y="330" font-size="46" font-weight="bold" fill="#e8eaf2">We are experiencing / an issue with 〜.</text>
+  <text x="62" y="370" font-size="26" fill="#9aa0ae">〜に問題が発生しています</text>
+  <text x="60" y="450" font-size="46" font-weight="bold" fill="#e8eaf2">Could you please / advise on 〜?</text>
+  <text x="62" y="490" font-size="26" fill="#9aa0ae">〜について教えていただけますか</text>
+  <line x1="60" y1="530" x2="1140" y2="530" stroke="#3a3f55" stroke-width="2"/>
+  <text x="60" y="575" font-size="26" fill="#9aa0ae">コツ：何について ／ どんな状況 ／ 何をしてほしいか</text>
+  <text x="60" y="625" font-size="28" fill="#e8eaf2">まとめ：<tspan fill="#ffd028">用件 → 状況 → 依頼</tspan> の順で並べる</text>
+</svg>

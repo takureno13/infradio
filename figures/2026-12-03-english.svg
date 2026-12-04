@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="sans-serif">
+  <rect x="0" y="0" width="1200" height="675" rx="12" ry="12" fill="#171a26"/>
+  <text x="60" y="52" font-size="22" fill="#9aa0ae">いんふらじお ｜ 今日の英語：会議の日程調整</text>
+  <text x="60" y="108" font-size="40" font-weight="bold" fill="#ffd028">会議の日程をメールやチャットで調整する</text>
+  <line x1="60" y1="132" x2="1140" y2="132" stroke="#ffd028" stroke-width="2" opacity="0.6"/>
+  <text x="60" y="205" font-size="30" font-weight="bold" fill="#ffd028">1</text>
+  <text x="105" y="205" font-size="44" font-weight="bold" fill="#e8eaf2">Are you available <tspan fill="#9aa0ae" font-weight="normal">/</tspan> on Friday?</text>
+  <text x="105" y="246" font-size="26" fill="#9aa0ae">金曜日にご都合はいかがですか</text>
+  <line x1="60" y1="276" x2="1140" y2="276" stroke="#9aa0ae" stroke-width="1" opacity="0.35"/>
+  <text x="60" y="340" font-size="30" font-weight="bold" fill="#ffd028">2</text>
+  <text x="105" y="340" font-size="44" font-weight="bold" fill="#e8eaf2">Would Thursday morning <tspan fill="#9aa0ae" font-weight="normal">/</tspan> work for you?</text>
+  <text x="105" y="381" font-size="26" fill="#9aa0ae">木曜の午前はいかがですか</text>
+  <line x1="60" y1="411" x2="1140" y2="411" stroke="#9aa0ae" stroke-width="1" opacity="0.35"/>
+  <text x="60" y="475" font-size="30" font-weight="bold" fill="#ffd028">3</text>
+  <text x="105" y="475" font-size="44" font-weight="bold" fill="#e8eaf2">Could we reschedule <tspan fill="#9aa0ae" font-weight="normal">/</tspan> our meeting <tspan fill="#9aa0ae" font-weight="normal">/</tspan> to next week?</text>
+  <text x="105" y="516" font-size="26" fill="#9aa0ae">会議を来週に変更できますか</text>
+  <line x1="60" y1="550" x2="1140" y2="550" stroke="#ffd028" stroke-width="2" opacity="0.6"/>
+  <text x="60" y="605" font-size="24" fill="#9aa0ae">まとめ：都合を聞く <tspan fill="#e8eaf2" font-weight="bold">available</tspan> ／ 候補を出す <tspan fill="#e8eaf2" font-weight="bold">work for you</tspan> ／ 変更を頼む <tspan fill="#e8eaf2" font-weight="bold">reschedule</tspan></text>
+  <text x="60" y="645" font-size="20" fill="#9aa0ae" opacity="0.8">I'm afraid not.＝残念ながら無理です ／ That works for me.＝それで大丈夫です</text>
+</svg>
