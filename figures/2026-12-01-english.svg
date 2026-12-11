@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="sans-serif">
+  <rect x="0" y="0" width="1200" height="675" rx="12" ry="12" fill="#171a26"/>
+  <text x="60" y="80" font-size="42" font-weight="bold" fill="#ffd028">今日の英語：変更作業の告知</text>
+  <text x="60" y="122" font-size="24" fill="#9aa0ae">「いつ・何を・どうなるか」を事前に伝える</text>
+  <line x1="60" y1="146" x2="1140" y2="146" stroke="#3a4055" stroke-width="2"/>
+  <text x="60" y="218" font-size="44" font-weight="bold" fill="#e8eaf2">We will perform maintenance / on 〜.</text>
+  <text x="60" y="258" font-size="26" fill="#9aa0ae">〜のメンテナンスを実施します</text>
+  <text x="60" y="348" font-size="44" font-weight="bold" fill="#e8eaf2">The service will be unavailable from 〜 to 〜.</text>
+  <text x="60" y="388" font-size="26" fill="#9aa0ae">〜から〜までサービスをご利用いただけません</text>
+  <text x="60" y="478" font-size="44" font-weight="bold" fill="#e8eaf2">We apologize / for any inconvenience.</text>
+  <text x="60" y="518" font-size="26" fill="#9aa0ae">ご不便をおかけし申し訳ございません</text>
+  <line x1="60" y1="568" x2="1140" y2="568" stroke="#3a4055" stroke-width="2"/>
+  <text x="60" y="625" font-size="30" fill="#e8eaf2"><tspan fill="#ffd028">まとめ：</tspan>何をする → いつ使えない → お詫び</text>
+</svg>

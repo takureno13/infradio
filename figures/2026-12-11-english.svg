@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="sans-serif">
+  <rect x="0" y="0" width="1200" height="675" rx="12" ry="12" fill="#171a26"/>
+  <text x="60" y="58" font-size="24" fill="#9aa0ae">今日の英語：引き継ぎ・申し送り（同僚に仕事を渡す場面）</text>
+  <text x="60" y="112" font-size="42" font-weight="bold" fill="#ffd028">休暇・担当交代で、進行中の作業を同僚に渡す</text>
+  <line x1="60" y1="140" x2="1140" y2="140" stroke="#3a3f55" stroke-width="2"/>
+  <text x="60" y="210" font-size="26" font-weight="bold" fill="#ffd028">① 宣言</text>
+  <text x="200" y="212" font-size="46" font-weight="bold" fill="#e8eaf2">I'm handing this over / to you.</text>
+  <text x="200" y="254" font-size="26" fill="#9aa0ae">これを引き継ぎます　｜　hand over＝手渡す</text>
+  <line x1="60" y1="285" x2="1140" y2="285" stroke="#2a2e40" stroke-width="1.5"/>
+  <text x="60" y="345" font-size="26" font-weight="bold" fill="#ffd028">② 現状</text>
+  <text x="200" y="347" font-size="46" font-weight="bold" fill="#e8eaf2">Here's / where things stand.</text>
+  <text x="200" y="389" font-size="26" fill="#9aa0ae">現状はこうです　｜　where things stand＝現在の状態</text>
+  <line x1="60" y1="420" x2="1140" y2="420" stroke="#2a2e40" stroke-width="1.5"/>
+  <text x="60" y="480" font-size="26" font-weight="bold" fill="#ffd028">③ 依頼</text>
+  <text x="200" y="482" font-size="46" font-weight="bold" fill="#e8eaf2">Please take it / from here.</text>
+  <text x="200" y="524" font-size="26" fill="#9aa0ae">ここからはお願いします　｜　take it＝引き取る／from here＝ここから</text>
+  <line x1="60" y1="565" x2="1140" y2="565" stroke="#3a3f55" stroke-width="2"/>
+  <text x="600" y="622" font-size="26" fill="#e8eaf2" text-anchor="middle">宣言（hand over）　→　現状（where things stand）　→　依頼（take it from here）</text>
+</svg>

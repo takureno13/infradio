@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="sans-serif">
+  <rect x="0" y="0" width="1200" height="675" rx="12" ry="12" fill="#171a26"/>
+  <text x="60" y="52" font-size="22" fill="#9aa0ae">いんふらじお｜今日の英語</text>
+  <text x="1140" y="52" font-size="22" fill="#9aa0ae" text-anchor="end">前回 #16：調査中の進捗連絡 → 今回：最終報告</text>
+  <text x="60" y="112" font-size="42" font-weight="bold" fill="#ffd028">障害対応の締めくくり（最終報告）</text>
+  <line x1="60" y1="138" x2="1140" y2="138" stroke="#ffd028" stroke-width="3"/>
+  <text x="60" y="205" font-size="46" font-weight="bold" fill="#e8eaf2">The issue is now / fully resolved.</text>
+  <text x="60" y="245" font-size="26" fill="#9aa0ae">問題は完全に解決しました</text>
+  <line x1="60" y1="275" x2="1140" y2="275" stroke="#3a3f52" stroke-width="2"/>
+  <text x="60" y="342" font-size="46" font-weight="bold" fill="#e8eaf2">We will share a full report / by Monday.</text>
+  <text x="60" y="382" font-size="26" fill="#9aa0ae">月曜日までに詳細な報告書をお送りします</text>
+  <line x1="60" y1="412" x2="1140" y2="412" stroke="#3a3f52" stroke-width="2"/>
+  <text x="60" y="479" font-size="46" font-weight="bold" fill="#e8eaf2">Please let us know /</text>
+  <text x="60" y="535" font-size="46" font-weight="bold" fill="#e8eaf2">if you notice anything unusual.</text>
+  <text x="60" y="575" font-size="26" fill="#9aa0ae">何かおかしい点に気づいたら、どうぞお知らせください</text>
+  <line x1="60" y1="605" x2="1140" y2="605" stroke="#ffd028" stroke-width="2"/>
+  <text x="60" y="643" font-size="24" fill="#9aa0ae">解決の宣言 → 報告書の約束 → 見守りのお願い</text>
+</svg>

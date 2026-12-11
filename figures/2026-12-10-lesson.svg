@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#e8eaf2"/>
+    </marker>
+  </defs>
+
+  <!-- 背景 -->
+  <rect x="0" y="0" width="1200" height="675" rx="12" fill="#171a26"/>
+
+  <!-- 見出し -->
+  <text x="40" y="74" font-size="42" font-weight="bold" fill="#e8eaf2">RAID＝ディスクを束ねて1つに</text>
+  <!-- 凡例：引き出し＝ディスク -->
+  <rect x="830" y="40" width="50" height="42" rx="5" fill="#23283a" stroke="#e8eaf2" stroke-width="3"/>
+  <rect x="845" y="68" width="20" height="6" rx="3" fill="#e8eaf2"/>
+  <text x="892" y="72" font-size="28" fill="#e8eaf2">引き出し＝ディスク</text>
+
+  <!-- パネル枠 -->
+  <rect x="30" y="100" width="370" height="460" rx="12" fill="#1f2333" stroke="#3a4060" stroke-width="2"/>
+  <rect x="415" y="100" width="370" height="460" rx="12" fill="#1f2333" stroke="#3a4060" stroke-width="2"/>
+  <rect x="800" y="100" width="370" height="460" rx="12" fill="#1f2333" stroke="#3a4060" stroke-width="2"/>
+
+  <!-- ===== ① 分散 ===== -->
+  <text x="215" y="148" font-size="32" font-weight="bold" fill="#e8eaf2" text-anchor="middle">① 分散 = <tspan fill="#ffd028">RAID 0</tspan></text>
+  <!-- レシピカード -->
+  <g font-size="28" fill="#171a26" text-anchor="middle" font-weight="bold">
+    <rect x="115" y="172" width="40" height="48" rx="4" fill="#e8eaf2"/><text x="135" y="206">A</text>
+    <rect x="165" y="172" width="40" height="48" rx="4" fill="#e8eaf2"/><text x="185" y="206">B</text>
+    <rect x="215" y="172" width="40" height="48" rx="4" fill="#e8eaf2"/><text x="235" y="206">C</text>
+    <rect x="265" y="172" width="40" height="48" rx="4" fill="#e8eaf2"/><text x="285" y="206">D</text>
+  </g>
+  <line x1="185" y1="228" x2="135" y2="262" stroke="#e8eaf2" stroke-width="4" marker-end="url(#ah)"/>
+  <line x1="235" y1="228" x2="285" y2="262" stroke="#e8eaf2" stroke-width="4" marker-end="url(#ah)"/>
+  <!-- 引き出し -->
+  <rect x="60" y="270" width="140" height="140" rx="8" fill="#23283a" stroke="#e8eaf2" stroke-width="3"/>
+  <rect x="230" y="270" width="140" height="140" rx="8" fill="#23283a" stroke="#e8eaf2" stroke-width="3"/>
+  <rect x="105" y="388" width="50" height="8" rx="4" fill="#e8eaf2"/>
+  <rect x="275" y="388" width="50" height="8" rx="4" fill="#e8eaf2"/>
+  <g font-size="28" fill="#171a26" text-anchor="middle" font-weight="bold">
+    <rect x="78" y="292" width="45" height="58" rx="4" fill="#e8eaf2"/><text x="100" y="331">A</text>
+    <rect x="137" y="292" width="45" height="58" rx="4" fill="#e8eaf2"/><text x="159" y="331">C</text>
+    <rect x="248" y="292" width="45" height="58" rx="4" fill="#e8eaf2"/><text x="270" y="331">B</text>
+    <rect x="307" y="292" width="45" height="58" rx="4" fill="#e8eaf2"/><text x="329" y="331">D</text>
+  </g>
+  <text x="215" y="468" font-size="32" font-weight="bold" fill="#ffd028" text-anchor="middle">速い</text>
+  <text x="215" y="515" font-size="28" fill="#e5484d" text-anchor="middle">1台壊れると全体×</text>
+
+  <!-- ===== ② コピー ===== -->
+  <text x="600" y="148" font-size="32" font-weight="bold" fill="#e8eaf2" text-anchor="middle">② コピー = <tspan fill="#ffd028">RAID 1</tspan></text>
+  <g font-size="28" fill="#171a26" text-anchor="middle" font-weight="bold">
+    <rect x="555" y="172" width="40" height="48" rx="4" fill="#e8eaf2"/><text x="575" y="206">A</text>
+    <rect x="605" y="172" width="40" height="48" rx="4" fill="#e8eaf2"/><text x="625" y="206">B</text>
+  </g>
+  <line x1="580" y1="228" x2="520" y2="262" stroke="#e8eaf2" stroke-width="4" marker-end="url(#ah)"/>
+  <line x1="620" y1="228" x2="680" y2="262" stroke="#e8eaf2" stroke-width="4" marker-end="url(#ah)"/>
+  <rect x="445" y="270" width="140" height="140" rx="8" fill="#23283a" stroke="#e8eaf2" stroke-width="3"/>
+  <rect x="615" y="270" width="140" height="140" rx="8" fill="#23283a" stroke="#e8eaf2" stroke-width="3"/>
+  <rect x="490" y="388" width="50" height="8" rx="4" fill="#e8eaf2"/>
+  <rect x="660" y="388" width="50" height="8" rx="4" fill="#e8eaf2"/>
+  <g font-size="28" fill="#171a26" text-anchor="middle" font-weight="bold">
+    <rect x="463" y="292" width="45" height="58" rx="4" fill="#e8eaf2"/><text x="485" y="331">A</text>
+    <rect x="522" y="292" width="45" height="58" rx="4" fill="#e8eaf2"/><text x="544" y="331">B</text>
+    <rect x="633" y="292" width="45" height="58" rx="4" fill="#e8eaf2"/><text x="655" y="331">A</text>
+    <rect x="692" y="292" width="45" height="58" rx="4" fill="#e8eaf2"/><text x="714" y="331">B</text>
+  </g>
+  <!-- 故障 -->
+  <line x1="630" y1="285" x2="740" y2="395" stroke="#e5484d" stroke-width="9" stroke-linecap="round"/>
+  <line x1="740" y1="285" x2="630" y2="395" stroke="#e5484d" stroke-width="9" stroke-linecap="round"/>
+  <text x="600" y="468" font-size="32" font-weight="bold" fill="#ffd028" text-anchor="middle">片方壊れてもOK</text>
+  <text x="600" y="515" font-size="28" fill="#e8eaf2" text-anchor="middle">容量は1台分</text>
+
+  <!-- ===== ③ パリティ ===== -->
+  <text x="985" y="148" font-size="32" font-weight="bold" fill="#e8eaf2" text-anchor="middle">③ パリティ = <tspan fill="#ffd028">RAID 5</tspan></text>
+  <rect x="822" y="180" width="95" height="130" rx="8" fill="#23283a" stroke="#e8eaf2" stroke-width="3"/>
+  <rect x="937" y="180" width="95" height="130" rx="8" fill="#23283a" stroke="#e8eaf2" stroke-width="3"/>
+  <rect x="1052" y="180" width="95" height="130" rx="8" fill="#23283a" stroke="#e8eaf2" stroke-width="3"/>
+  <rect x="852" y="290" width="36" height="7" rx="3" fill="#e8eaf2"/>
+  <rect x="967" y="290" width="36" height="7" rx="3" fill="#e8eaf2"/>
+  <rect x="1082" y="290" width="36" height="7" rx="3" fill="#e8eaf2"/>
+  <g font-size="48" font-weight="bold" fill="#e8eaf2" text-anchor="middle">
+    <text x="869" y="260">3</text>
+    <text x="984" y="260">5</text>
+    <text x="1099" y="260">4</text>
+  </g>
+  <line x1="950" y1="195" x2="1019" y2="295" stroke="#e5484d" stroke-width="9" stroke-linecap="round"/>
+  <line x1="1019" y1="195" x2="950" y2="295" stroke="#e5484d" stroke-width="9" stroke-linecap="round"/>
+  <!-- 控えのメモ -->
+  <rect x="895" y="340" width="180" height="66" rx="6" fill="#ffd028"/>
+  <text x="985" y="385" font-size="32" font-weight="bold" fill="#171a26" text-anchor="middle">控え：12</text>
+  <text x="985" y="468" font-size="34" font-weight="bold" fill="#e8eaf2" text-anchor="middle">12−3−4＝<tspan fill="#ffd028">5</tspan></text>
+  <text x="985" y="515" font-size="28" fill="#e8eaf2" text-anchor="middle">控えで復元できる</text>
+
+  <!-- 注意 -->
+  <rect x="30" y="580" width="1140" height="70" rx="12" fill="none" stroke="#e5484d" stroke-width="3"/>
+  <text x="600" y="625" font-size="30" fill="#e8eaf2" text-anchor="middle">注意：RAIDは<tspan fill="#e5484d" font-weight="bold">バックアップの代わりにならない</tspan></text>
+</svg>
