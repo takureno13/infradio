@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="sans-serif">
+  <rect x="0" y="0" width="1200" height="675" rx="12" ry="12" fill="#171a26"/>
+  <text x="60" y="58" font-size="24" fill="#9aa0ae">いんふらじお｜今日の英語：会議で確認・質問する</text>
+  <text x="60" y="118" font-size="42" font-weight="bold" fill="#ffd028">会議で説明を聞いて、確認・質問する</text>
+  <line x1="60" y1="146" x2="1140" y2="146" stroke="#ffd028" stroke-width="3"/>
+  <text x="60" y="218" font-size="46" font-weight="bold" fill="#e8eaf2">Just to clarify, ...</text>
+  <text x="60" y="258" font-size="26" fill="#9aa0ae">確認ですが、〜ということですか（clarify＝はっきりさせる）</text>
+  <line x1="60" y1="292" x2="1140" y2="292" stroke="#3a3f52" stroke-width="2"/>
+  <text x="60" y="366" font-size="46" font-weight="bold" fill="#e8eaf2">Could you walk me through / that again?</text>
+  <text x="60" y="406" font-size="26" fill="#9aa0ae">もう一度、順を追って説明してもらえますか（walk me through＝順に案内するように説明する）</text>
+  <line x1="60" y1="440" x2="1140" y2="440" stroke="#3a3f52" stroke-width="2"/>
+  <text x="60" y="514" font-size="46" font-weight="bold" fill="#e8eaf2">Let me make sure / I understand.</text>
+  <text x="60" y="554" font-size="26" fill="#9aa0ae">理解が合っているか確認させてください（make sure＝確かめる）</text>
+  <line x1="60" y1="592" x2="1140" y2="592" stroke="#ffd028" stroke-width="2"/>
+  <text x="60" y="636" font-size="24" fill="#9aa0ae">まとめ：聞き返しは間違いを防ぐ大事なひと言</text>
+</svg>
