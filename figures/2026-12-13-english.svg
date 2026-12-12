@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="sans-serif">
+  <rect x="0" y="0" width="1200" height="675" rx="12" ry="12" fill="#171a26"/>
+
+  <text x="80" y="58" font-size="22" fill="#9aa0ae">いんふらじお｜今日の英語：会議で提案する・意見を言う</text>
+  <text x="80" y="112" font-size="42" font-weight="bold" fill="#ffd028">作業の進め方を話し合う会議で、案を出す・賛成する</text>
+  <line x1="80" y1="138" x2="1120" y2="138" stroke="#ffd028" stroke-width="2" opacity="0.6"/>
+
+  <text x="80" y="205" font-size="46" font-weight="bold" fill="#e8eaf2">How about / restarting the server?</text>
+  <text x="80" y="245" font-size="26" fill="#9aa0ae">提案｜サーバーを再起動してはどうですか（How about ＋ 〜ing ＝ 柔らかい提案）</text>
+  <line x1="80" y1="277" x2="1120" y2="277" stroke="#3a3f52" stroke-width="1.5"/>
+
+  <text x="80" y="340" font-size="46" font-weight="bold" fill="#e8eaf2">I think / we should / check the logs first.</text>
+  <text x="80" y="380" font-size="26" fill="#9aa0ae">意見｜まずログを確認すべきだと思います（I think ＋ we should ＝ 意見をはっきり言う）</text>
+  <line x1="80" y1="412" x2="1120" y2="412" stroke="#3a3f52" stroke-width="1.5"/>
+
+  <text x="80" y="475" font-size="46" font-weight="bold" fill="#e8eaf2">That sounds good / to me.</text>
+  <text x="80" y="515" font-size="26" fill="#9aa0ae">賛成｜いいと思います（That sounds good ＋ to me ＝ 賛成の返事）</text>
+  <line x1="80" y1="550" x2="1120" y2="550" stroke="#ffd028" stroke-width="2" opacity="0.6"/>
+
+  <text x="80" y="598" font-size="24" fill="#e8eaf2">まとめ：提案＝How about ...?　／　意見＝I think we should ...　／　賛成＝That sounds good to me.</text>
+  <text x="80" y="638" font-size="20" fill="#9aa0ae">会話例　A: How about restarting the server first?　B: That sounds good to me. I think we should tell the users, too.</text>
+</svg>
