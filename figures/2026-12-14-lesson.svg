@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="sans-serif">
+  <defs>
+    <marker id="arrY" markerWidth="10" markerHeight="10" refX="6" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ffd028"/>
+    </marker>
+  </defs>
+
+  <!-- 背景 -->
+  <rect x="0" y="0" width="1200" height="675" rx="12" fill="#171a26"/>
+
+  <!-- 見出し -->
+  <text x="600" y="66" text-anchor="middle" font-size="44" font-weight="bold" fill="#e8eaf2">今日の用語：<tspan fill="#ffd028">SnapMirror</tspan></text>
+  <text x="600" y="110" text-anchor="middle" font-size="28" fill="#e8eaf2">Snapshot（写真）を別の建物へ送り、鏡写しを持つ</text>
+
+  <!-- 拠点A：建物 -->
+  <polygon points="40,210 265,140 490,210" fill="none" stroke="#e8eaf2" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="50" y="210" width="430" height="255" fill="none" stroke="#e8eaf2" stroke-width="4"/>
+  <text x="265" y="198" text-anchor="middle" font-size="30" font-weight="bold" fill="#e8eaf2">拠点A</text>
+  <!-- 被災マーク -->
+  <g stroke="#e5484d" stroke-width="7" stroke-linecap="round">
+    <line x1="430" y1="140" x2="470" y2="180"/>
+    <line x1="470" y1="140" x2="430" y2="180"/>
+  </g>
+
+  <!-- 拠点A：ストレージ（データ） -->
+  <rect x="80" y="245" width="160" height="190" rx="8" fill="none" stroke="#e8eaf2" stroke-width="3"/>
+  <line x1="80" y1="295" x2="240" y2="295" stroke="#e8eaf2" stroke-width="2"/>
+  <line x1="80" y1="345" x2="240" y2="345" stroke="#e8eaf2" stroke-width="2"/>
+  <line x1="80" y1="395" x2="240" y2="395" stroke="#e8eaf2" stroke-width="2"/>
+  <text x="160" y="330" text-anchor="middle" font-size="30" fill="#e8eaf2">データ</text>
+
+  <!-- 拠点A：Snapshot（写真の束） -->
+  <rect x="300" y="250" width="130" height="95" rx="6" fill="#171a26" stroke="#e8eaf2" stroke-width="3"/>
+  <rect x="285" y="265" width="130" height="95" rx="6" fill="#171a26" stroke="#e8eaf2" stroke-width="3"/>
+  <rect x="270" y="280" width="130" height="95" rx="6" fill="#171a26" stroke="#ffd028" stroke-width="3"/>
+  <circle cx="300" cy="310" r="10" fill="none" stroke="#ffd028" stroke-width="3"/>
+  <polyline points="282,365 320,330 345,350 368,325 392,365" fill="none" stroke="#ffd028" stroke-width="3" stroke-linejoin="round"/>
+  <text x="350" y="420" text-anchor="middle" font-size="28" fill="#ffd028">Snapshot</text>
+  <text x="350" y="452" text-anchor="middle" font-size="28" fill="#e8eaf2">（写真）</text>
+
+  <!-- 中央：送る矢印 -->
+  <text x="608" y="292" text-anchor="middle" font-size="28" fill="#e8eaf2">① 最初：全体</text>
+  <line x1="500" y1="325" x2="700" y2="325" stroke="#ffd028" stroke-width="10" marker-end="url(#arrY)"/>
+  <text x="608" y="378" text-anchor="middle" font-size="28" fill="#ffd028">② 以後：差分だけ</text>
+  <text x="608" y="420" text-anchor="middle" font-size="28" fill="#e8eaf2">定期的に送る</text>
+
+  <!-- 拠点B：建物 -->
+  <polygon points="720,210 945,140 1170,210" fill="none" stroke="#e8eaf2" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="730" y="210" width="430" height="255" fill="none" stroke="#e8eaf2" stroke-width="4"/>
+  <text x="945" y="198" text-anchor="middle" font-size="30" font-weight="bold" fill="#e8eaf2">拠点B</text>
+
+  <!-- 拠点B：金庫（ミラー） -->
+  <rect x="770" y="240" width="350" height="200" rx="10" fill="none" stroke="#ffd028" stroke-width="4"/>
+  <rect x="785" y="255" width="320" height="170" rx="6" fill="none" stroke="#ffd028" stroke-width="2"/>
+  <circle cx="1070" cy="340" r="22" fill="none" stroke="#ffd028" stroke-width="3"/>
+  <line x1="1070" y1="340" x2="1070" y2="322" stroke="#ffd028" stroke-width="3"/>
+  <text x="915" y="300" text-anchor="middle" font-size="28" fill="#e8eaf2">金庫</text>
+  <text x="915" y="345" text-anchor="middle" font-size="28" fill="#ffd028">ミラー（鏡写し）</text>
+  <rect x="850" y="370" width="50" height="38" rx="4" fill="none" stroke="#e8eaf2" stroke-width="2"/>
+  <rect x="890" y="370" width="50" height="38" rx="4" fill="#171a26" stroke="#e8eaf2" stroke-width="2"/>
+  <rect x="930" y="370" width="50" height="38" rx="4" fill="#171a26" stroke="#e8eaf2" stroke-width="2"/>
+
+  <!-- 切り替え -->
+  <text x="600" y="508" text-anchor="middle" font-size="28" fill="#e8eaf2"><tspan fill="#e5484d">拠点Aが使えない</tspan> → 拠点Bに切り替えて継続（最後に送った時点から）</text>
+
+  <!-- 2段構え -->
+  <rect x="50" y="530" width="530" height="125" rx="10" fill="none" stroke="#e8eaf2" stroke-width="3"/>
+  <text x="315" y="580" text-anchor="middle" font-size="32" font-weight="bold" fill="#e8eaf2">Snapshot ＝ 同じ装置の中</text>
+  <text x="315" y="628" text-anchor="middle" font-size="28" fill="#e8eaf2">うっかりミスへの備え</text>
+
+  <rect x="620" y="530" width="530" height="125" rx="10" fill="none" stroke="#ffd028" stroke-width="3"/>
+  <text x="885" y="580" text-anchor="middle" font-size="32" font-weight="bold" fill="#ffd028">SnapMirror ＝ 別の拠点へ</text>
+  <text x="885" y="628" text-anchor="middle" font-size="28" fill="#e8eaf2">災害への備え</text>
+</svg>
