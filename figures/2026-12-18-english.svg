@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="sans-serif">
+  <rect x="0" y="0" width="1200" height="675" rx="12" ry="12" fill="#171a26"/>
+  <text x="60" y="52" font-size="22" fill="#9aa0ae">今日の英語</text>
+  <text x="60" y="102" font-size="42" font-weight="bold" fill="#ffd028">場面：オンライン会議の接続トラブル</text>
+  <line x1="60" y1="128" x2="1140" y2="128" stroke="#ffd028" stroke-width="2" opacity="0.6"/>
+  <text x="60" y="188" font-size="30" font-weight="bold" fill="#ffd028">1</text>
+  <text x="100" y="188" font-size="48" font-weight="bold" fill="#e8eaf2">Can you / hear me?</text>
+  <text x="100" y="226" font-size="26" fill="#9aa0ae">聞こえていますか</text>
+  <text x="1140" y="188" font-size="22" fill="#9aa0ae" text-anchor="end">音声確認</text>
+  <line x1="60" y1="248" x2="1140" y2="248" stroke="#3a3f52" stroke-width="1"/>
+  <text x="60" y="303" font-size="30" font-weight="bold" fill="#ffd028">2</text>
+  <text x="100" y="303" font-size="48" font-weight="bold" fill="#e8eaf2">You're / on mute.</text>
+  <text x="100" y="341" font-size="26" fill="#9aa0ae">ミュートになっていますよ</text>
+  <text x="1140" y="303" font-size="22" fill="#9aa0ae" text-anchor="end">ミュートの指摘</text>
+  <line x1="60" y1="363" x2="1140" y2="363" stroke="#3a3f52" stroke-width="1"/>
+  <text x="60" y="418" font-size="30" font-weight="bold" fill="#ffd028">3</text>
+  <text x="100" y="418" font-size="48" font-weight="bold" fill="#e8eaf2">Sorry, / I was on mute.</text>
+  <text x="100" y="456" font-size="26" fill="#9aa0ae">すみません、ミュートになっていました</text>
+  <text x="1140" y="418" font-size="22" fill="#9aa0ae" text-anchor="end">自分がミュートだったとき</text>
+  <line x1="60" y1="478" x2="1140" y2="478" stroke="#3a3f52" stroke-width="1"/>
+  <text x="60" y="533" font-size="30" font-weight="bold" fill="#ffd028">4</text>
+  <text x="100" y="533" font-size="48" font-weight="bold" fill="#e8eaf2">Let me / share my screen.</text>
+  <text x="100" y="571" font-size="26" fill="#9aa0ae">画面を共有しますね</text>
+  <text x="1140" y="533" font-size="22" fill="#9aa0ae" text-anchor="end">画面共有の前置き</text>
+  <line x1="60" y1="602" x2="1140" y2="602" stroke="#ffd028" stroke-width="2" opacity="0.6"/>
+  <text x="60" y="642" font-size="22" fill="#9aa0ae">まとめ：音声確認 ／ ミュートの指摘 ／ 画面共有の前置き</text>
+</svg>
