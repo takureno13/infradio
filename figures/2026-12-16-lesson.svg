@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="sans-serif">
+  <defs>
+    <marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#e8eaf2"/>
+    </marker>
+    <marker id="ay" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ffd028"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="675" rx="12" fill="#171a26"/>
+
+  <text x="600" y="56" text-anchor="middle" font-size="40" font-weight="bold" fill="#e8eaf2">専用ストレージ vs HCI</text>
+  <line x1="600" y1="85" x2="600" y2="610" stroke="#e8eaf2" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="6 8"/>
+
+  <!-- ===== 左：専用ストレージ ===== -->
+  <text x="300" y="115" text-anchor="middle" font-size="40" font-weight="bold" fill="#e8eaf2">専用ストレージ</text>
+  <text x="300" y="152" text-anchor="middle" font-size="28" fill="#e8eaf2" fill-opacity="0.75">倉庫専用の建物へ取りに行く</text>
+
+  <!-- サーバー -->
+  <g fill="none" stroke="#e8eaf2" stroke-width="3">
+    <rect x="60" y="178" width="140" height="52" rx="6"/>
+    <rect x="230" y="178" width="140" height="52" rx="6"/>
+    <rect x="400" y="178" width="140" height="52" rx="6"/>
+  </g>
+  <g font-size="28" fill="#e8eaf2" text-anchor="middle">
+    <text x="130" y="214">サーバー</text>
+    <text x="300" y="214">サーバー</text>
+    <text x="470" y="214">サーバー</text>
+  </g>
+  <g stroke="#e8eaf2" stroke-width="3">
+    <line x1="130" y1="230" x2="130" y2="258"/>
+    <line x1="300" y1="230" x2="300" y2="258"/>
+    <line x1="470" y1="230" x2="470" y2="258"/>
+  </g>
+
+  <!-- ネットワーク -->
+  <rect x="60" y="258" width="480" height="42" rx="21" fill="none" stroke="#e5484d" stroke-width="3"/>
+  <text x="300" y="289" text-anchor="middle" font-size="28" fill="#e8eaf2">ネットワーク</text>
+  <line x1="300" y1="300" x2="300" y2="340" stroke="#e8eaf2" stroke-width="3" marker-end="url(#aw)" marker-start="url(#aw)"/>
+  <text x="322" y="332" font-size="28" fill="#e5484d">必ず経由 → 遅延</text>
+
+  <!-- 倉庫（建物） -->
+  <polygon points="150,390 300,345 450,390" fill="none" stroke="#e8eaf2" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="165" y="390" width="270" height="120" fill="none" stroke="#e8eaf2" stroke-width="3"/>
+  <g stroke="#e8eaf2" stroke-width="2">
+    <line x1="175" y1="450" x2="425" y2="450"/>
+  </g>
+  <g fill="#e8eaf2" fill-opacity="0.25" stroke="#e8eaf2" stroke-width="2">
+    <rect x="185" y="405" width="40" height="38"/><rect x="235" y="405" width="40" height="38"/>
+    <rect x="285" y="405" width="40" height="38"/><rect x="335" y="405" width="40" height="38"/>
+    <rect x="385" y="405" width="34" height="38"/>
+    <rect x="185" y="462" width="40" height="38"/><rect x="235" y="462" width="40" height="38"/>
+    <rect x="285" y="462" width="40" height="38"/><rect x="335" y="462" width="40" height="38"/>
+    <rect x="385" y="462" width="34" height="38"/>
+  </g>
+  <text x="300" y="550" text-anchor="middle" font-size="28" fill="#e8eaf2">専用装置（守りはSnapshot）</text>
+  <text x="300" y="595" text-anchor="middle" font-size="28" fill="#ffd028">倉庫だけ大きくできる</text>
+
+  <!-- ===== 右：HCI ===== -->
+  <text x="900" y="115" text-anchor="middle" font-size="40" font-weight="bold" fill="#e8eaf2">HCI</text>
+  <text x="900" y="152" text-anchor="middle" font-size="28" fill="#e8eaf2" fill-opacity="0.75">各オフィスの書庫を1つの倉庫に</text>
+
+  <!-- ノード -->
+  <g fill="none" stroke="#e8eaf2" stroke-width="3">
+    <rect x="630" y="175" width="160" height="255" rx="8"/>
+    <rect x="820" y="175" width="160" height="255" rx="8"/>
+    <rect x="1010" y="175" width="160" height="255" rx="8"/>
+  </g>
+  <g font-size="28" fill="#e8eaf2" text-anchor="middle">
+    <text x="710" y="210">サーバー</text>
+    <text x="900" y="210">サーバー</text>
+    <text x="1090" y="210">サーバー</text>
+  </g>
+  <!-- VM -->
+  <g fill="none" stroke="#e8eaf2" stroke-width="2">
+    <rect x="660" y="225" width="100" height="44" rx="4"/>
+    <rect x="850" y="225" width="100" height="44" rx="4"/>
+    <rect x="1040" y="225" width="100" height="44" rx="4"/>
+  </g>
+  <g font-size="28" fill="#e8eaf2" text-anchor="middle">
+    <text x="710" y="257">VM</text>
+    <text x="900" y="257">VM</text>
+    <text x="1090" y="257">VM</text>
+  </g>
+
+  <!-- 束ねた置き場 -->
+  <rect x="640" y="320" width="520" height="100" rx="8" fill="#ffd028" fill-opacity="0.08" stroke="#ffd028" stroke-width="2.5" stroke-dasharray="10 7"/>
+
+  <!-- データ（RF2：各データが2か所） -->
+  <g stroke="#e8eaf2" stroke-width="2" fill="#e8eaf2" fill-opacity="0.18">
+    <rect x="652" y="345" width="54" height="50"/><rect x="714" y="345" width="54" height="50"/>
+    <rect x="842" y="345" width="54" height="50"/><rect x="904" y="345" width="54" height="50"/>
+    <rect x="1032" y="345" width="54" height="50"/><rect x="1094" y="345" width="54" height="50"/>
+  </g>
+  <g font-size="30" font-weight="bold" fill="#e8eaf2" text-anchor="middle">
+    <text x="679" y="381">A</text><text x="741" y="381">C</text>
+    <text x="869" y="381">A</text><text x="931" y="381">B</text>
+    <text x="1059" y="381">B</text><text x="1121" y="381">C</text>
+  </g>
+
+  <!-- 手元で読む -->
+  <line x1="679" y1="343" x2="679" y2="276" stroke="#ffd028" stroke-width="5" marker-end="url(#ay)"/>
+
+  <text x="900" y="465" text-anchor="middle" font-size="28" fill="#e8eaf2">ソフトで束ねて1つの置き場</text>
+  <text x="900" y="505" text-anchor="middle" font-size="28" fill="#e8eaf2">RF2：同じデータを2台に</text>
+  <text x="900" y="550" text-anchor="middle" font-size="28" fill="#ffd028">データローカリティ＝手元で読める</text>
+  <text x="900" y="595" text-anchor="middle" font-size="28" fill="#ffd028">オフィスごと増やせる</text>
+
+  <!-- 結論 -->
+  <text x="600" y="648" text-anchor="middle" font-size="28" fill="#e8eaf2">どちらが上ではない ── 用途で選ぶ・組み合わせも</text>
+</svg>

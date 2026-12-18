@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ffd028"/>
+    </marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#e8eaf2"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="675" rx="12" fill="#171a26"/>
+
+  <text x="40" y="70" font-size="44" font-weight="bold" fill="#e8eaf2"><tspan fill="#ffd028">ONTAP</tspan>＝1人の管理人 <tspan fill="#e5484d" font-size="36">(unified)</tspan></text>
+
+  <rect x="30" y="100" width="780" height="480" rx="16" fill="none" stroke="#5a6280" stroke-width="2" stroke-dasharray="10 8"/>
+  <text x="45" y="140" font-size="28" fill="#aab0c4">社内（オンプレ）</text>
+
+  <rect x="270" y="115" width="300" height="100" rx="14" fill="#262b3d" stroke="#ffd028" stroke-width="3"/>
+  <circle cx="315" cy="145" r="16" fill="#e8eaf2"/>
+  <path d="M290,200 Q290,168 315,168 Q340,168 340,200 z" fill="#e8eaf2"/>
+  <text x="455" y="160" font-size="40" font-weight="bold" fill="#ffd028" text-anchor="middle">ONTAP</text>
+  <text x="455" y="198" font-size="28" fill="#e8eaf2" text-anchor="middle">頭脳のOS</text>
+
+  <line x1="380" y1="215" x2="170" y2="290" stroke="#ffd028" stroke-width="4" marker-end="url(#ah)"/>
+  <line x1="420" y1="215" x2="420" y2="290" stroke="#ffd028" stroke-width="4" marker-end="url(#ah)"/>
+  <line x1="460" y1="215" x2="670" y2="290" stroke="#ffd028" stroke-width="4" marker-end="url(#ah)"/>
+
+  <rect x="75" y="300" width="160" height="160" rx="6" fill="#262b3d" stroke="#e8eaf2" stroke-width="3"/>
+  <line x1="75" y1="353" x2="235" y2="353" stroke="#e8eaf2" stroke-width="3"/>
+  <line x1="75" y1="406" x2="235" y2="406" stroke="#e8eaf2" stroke-width="3"/>
+  <rect x="135" y="322" width="40" height="10" rx="4" fill="#e8eaf2"/>
+  <rect x="135" y="375" width="40" height="10" rx="4" fill="#e8eaf2"/>
+  <rect x="135" y="428" width="40" height="10" rx="4" fill="#e8eaf2"/>
+  <text x="155" y="508" font-size="32" font-weight="bold" fill="#e8eaf2" text-anchor="middle">引き出し</text>
+  <text x="155" y="548" font-size="28" fill="#aab0c4" text-anchor="middle">SAN・ブロック</text>
+
+  <rect x="340" y="300" width="160" height="160" fill="none" stroke="#e8eaf2" stroke-width="3"/>
+  <line x1="340" y1="353" x2="500" y2="353" stroke="#e8eaf2" stroke-width="3"/>
+  <line x1="340" y1="406" x2="500" y2="406" stroke="#e8eaf2" stroke-width="3"/>
+  <rect x="355" y="320" width="30" height="33" fill="#5a6280"/>
+  <rect x="395" y="328" width="40" height="25" fill="#5a6280"/>
+  <rect x="445" y="315" width="25" height="38" fill="#5a6280"/>
+  <rect x="360" y="376" width="45" height="30" fill="#5a6280"/>
+  <rect x="420" y="381" width="30" height="25" fill="#5a6280"/>
+  <rect x="355" y="430" width="35" height="30" fill="#5a6280"/>
+  <rect x="405" y="425" width="45" height="35" fill="#5a6280"/>
+  <text x="420" y="508" font-size="32" font-weight="bold" fill="#e8eaf2" text-anchor="middle">共有棚</text>
+  <text x="420" y="548" font-size="28" fill="#aab0c4" text-anchor="middle">NAS・ファイル</text>
+
+  <polygon points="600,360 685,300 770,360" fill="#262b3d" stroke="#e8eaf2" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="615" y="360" width="140" height="100" fill="#262b3d" stroke="#e8eaf2" stroke-width="3"/>
+  <rect x="660" y="400" width="50" height="60" fill="#5a6280"/>
+  <text x="685" y="508" font-size="32" font-weight="bold" fill="#e8eaf2" text-anchor="middle">倉庫</text>
+  <text x="685" y="548" font-size="28" fill="#aab0c4" text-anchor="middle">オブジェクト</text>
+
+  <line x1="580" y1="170" x2="862" y2="195" stroke="#e8eaf2" stroke-width="3" stroke-dasharray="10 6" marker-start="url(#aw)" marker-end="url(#aw)"/>
+  <text x="720" y="160" font-size="28" fill="#e8eaf2" text-anchor="middle">同じ</text>
+
+  <circle cx="935" cy="190" r="55" fill="#2e3550"/>
+  <circle cx="1010" cy="160" r="70" fill="#2e3550"/>
+  <circle cx="1090" cy="195" r="55" fill="#2e3550"/>
+  <rect x="880" y="190" width="265" height="60" rx="30" fill="#2e3550"/>
+  <text x="1012" y="220" font-size="40" font-weight="bold" fill="#ffd028" text-anchor="middle">ONTAP</text>
+  <text x="1012" y="300" font-size="30" fill="#e8eaf2" text-anchor="middle">クラウドでも同じ</text>
+  <text x="1012" y="345" font-size="28" fill="#aab0c4" text-anchor="middle">AWS・Azure・Google</text>
+
+  <rect x="855" y="400" width="315" height="160" rx="14" fill="#262b3d" stroke="#5a6280" stroke-width="2"/>
+  <text x="1012" y="463" font-size="32" fill="#e8eaf2" text-anchor="middle">NetApp＝会社</text>
+  <text x="1012" y="523" font-size="32" fill="#e8eaf2" text-anchor="middle"><tspan fill="#ffd028">ONTAP</tspan>＝OS</text>
+
+  <text x="600" y="635" font-size="32" fill="#e8eaf2" text-anchor="middle">ルールも手順も<tspan fill="#ffd028" font-weight="bold">1つ</tspan> ／ 社内とクラウドで同じ考え方</text>
+</svg>

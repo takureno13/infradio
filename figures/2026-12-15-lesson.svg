@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="sans-serif">
+  <defs>
+    <marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#e8eaf2"/>
+    </marker>
+    <marker id="ahy" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#ffd028"/>
+    </marker>
+  </defs>
+
+  <!-- 背景 -->
+  <rect x="0" y="0" width="1200" height="675" rx="12" fill="#171a26"/>
+
+  <!-- 見出し -->
+  <text x="600" y="68" text-anchor="middle" font-size="42" font-weight="bold" fill="#e8eaf2">「速い」は数字1つでは決まらない</text>
+
+  <!-- サーバ -->
+  <rect x="40" y="120" width="190" height="210" rx="10" fill="#232838" stroke="#e8eaf2" stroke-width="3"/>
+  <text x="135" y="168" text-anchor="middle" font-size="32" font-weight="bold" fill="#e8eaf2">サーバ</text>
+  <rect x="65" y="195" width="140" height="28" rx="4" fill="none" stroke="#e8eaf2" stroke-width="2"/>
+  <rect x="65" y="237" width="140" height="28" rx="4" fill="none" stroke="#e8eaf2" stroke-width="2"/>
+  <rect x="65" y="279" width="140" height="28" rx="4" fill="none" stroke="#e8eaf2" stroke-width="2"/>
+  <circle cx="185" cy="209" r="5" fill="#ffd028"/>
+  <circle cx="185" cy="251" r="5" fill="#ffd028"/>
+  <circle cx="185" cy="293" r="5" fill="#ffd028"/>
+
+  <!-- ストレージ＝倉庫 -->
+  <polygon points="895,175 1027,108 1160,175" fill="#232838" stroke="#e8eaf2" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="910" y="175" width="235" height="155" fill="#232838" stroke="#e8eaf2" stroke-width="3"/>
+  <text x="1027" y="160" text-anchor="middle" font-size="28" font-weight="bold" fill="#e8eaf2">倉庫</text>
+  <text x="1027" y="212" text-anchor="middle" font-size="30" font-weight="bold" fill="#e8eaf2">ストレージ</text>
+  <line x1="925" y1="265" x2="1130" y2="265" stroke="#e8eaf2" stroke-width="3"/>
+  <line x1="925" y1="315" x2="1130" y2="315" stroke="#e8eaf2" stroke-width="3"/>
+  <rect x="940" y="235" width="34" height="30" fill="none" stroke="#ffd028" stroke-width="2"/>
+  <rect x="985" y="241" width="26" height="24" fill="none" stroke="#ffd028" stroke-width="2"/>
+  <rect x="1060" y="230" width="44" height="35" fill="none" stroke="#ffd028" stroke-width="2"/>
+  <rect x="950" y="287" width="44" height="28" fill="none" stroke="#ffd028" stroke-width="2"/>
+  <rect x="1030" y="283" width="30" height="32" fill="none" stroke="#ffd028" stroke-width="2"/>
+  <rect x="1075" y="291" width="36" height="24" fill="none" stroke="#ffd028" stroke-width="2"/>
+
+  <!-- 依頼（行き） -->
+  <line x1="245" y1="180" x2="890" y2="180" stroke="#e8eaf2" stroke-width="4" marker-end="url(#ah)"/>
+  <rect x="290" y="164" width="40" height="32" rx="3" fill="#171a26" stroke="#ffd028" stroke-width="3"/>
+  <rect x="360" y="164" width="40" height="32" rx="3" fill="#171a26" stroke="#ffd028" stroke-width="3"/>
+  <rect x="430" y="164" width="40" height="32" rx="3" fill="#171a26" stroke="#ffd028" stroke-width="3"/>
+  <text x="690" y="160" text-anchor="middle" font-size="28" fill="#e8eaf2">依頼＝注文1件ずつ</text>
+
+  <!-- 返事（帰り） -->
+  <line x1="890" y1="300" x2="245" y2="300" stroke="#e8eaf2" stroke-width="4" marker-end="url(#ah)"/>
+  <text x="567" y="340" text-anchor="middle" font-size="28" fill="#e8eaf2">返事</text>
+
+  <!-- 往復の待ち時間 -->
+  <path d="M265,192 Q255,240 265,288" fill="none" stroke="#e5484d" stroke-width="3"/>
+  <text x="567" y="250" text-anchor="middle" font-size="30" font-weight="bold" fill="#e5484d">この往復の待ち時間 ＝ レイテンシ</text>
+
+  <!-- 3つの数字カード -->
+  <rect x="40" y="375" width="355" height="165" rx="12" fill="#232838" stroke="#e5484d" stroke-width="3"/>
+  <text x="217" y="420" text-anchor="middle" font-size="34" font-weight="bold" fill="#ffd028">レイテンシ</text>
+  <text x="217" y="468" text-anchor="middle" font-size="28" fill="#e8eaf2">1件の待ち時間(ms)</text>
+  <text x="217" y="515" text-anchor="middle" font-size="28" fill="#e5484d">小さいほど良い</text>
+
+  <rect x="422" y="375" width="355" height="165" rx="12" fill="#232838" stroke="#e8eaf2" stroke-width="2"/>
+  <text x="599" y="420" text-anchor="middle" font-size="34" font-weight="bold" fill="#ffd028">IOPS</text>
+  <text x="599" y="468" text-anchor="middle" font-size="28" fill="#e8eaf2">1秒に何件さばく？</text>
+  <text x="599" y="515" text-anchor="middle" font-size="28" fill="#e8eaf2">1ms×順番→1000件</text>
+
+  <rect x="805" y="375" width="355" height="165" rx="12" fill="#232838" stroke="#e8eaf2" stroke-width="2"/>
+  <text x="982" y="420" text-anchor="middle" font-size="34" font-weight="bold" fill="#ffd028">スループット</text>
+  <text x="982" y="468" text-anchor="middle" font-size="28" fill="#e8eaf2">1秒に何MB運ぶ？</text>
+  <text x="982" y="515" text-anchor="middle" font-size="28" fill="#e8eaf2">＝IOPS×1件の大きさ</text>
+
+  <!-- 仕事で選ぶ -->
+  <rect x="40" y="565" width="545" height="80" rx="12" fill="none" stroke="#ffd028" stroke-width="2"/>
+  <text x="312" y="616" text-anchor="middle" font-size="28" fill="#e8eaf2">小さく大量(DB) → <tspan fill="#ffd028" font-weight="bold">IOPS・レイテンシ</tspan></text>
+  <rect x="615" y="565" width="545" height="80" rx="12" fill="none" stroke="#ffd028" stroke-width="2"/>
+  <text x="887" y="616" text-anchor="middle" font-size="28" fill="#e8eaf2">大きなファイル → <tspan fill="#ffd028" font-weight="bold">スループット</tspan></text>
+</svg>
