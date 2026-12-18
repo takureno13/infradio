@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="sans-serif">
+  <rect x="0" y="0" width="1200" height="675" rx="12" ry="12" fill="#171a26"/>
+  <text x="60" y="56" font-size="24" fill="#9aa0ae">今日の英語：助けを求める・相談する</text>
+  <text x="60" y="112" font-size="44" font-weight="bold" fill="#ffd028">場面：エラーで困っている</text>
+  <line x1="60" y1="140" x2="1140" y2="140" stroke="#9aa0ae" stroke-width="2" opacity="0.6"/>
+  <text x="60" y="212" font-size="26" fill="#9aa0ae">① 伝える</text>
+  <text x="220" y="214" font-size="52" font-weight="bold" fill="#e8eaf2">I'm stuck / on this.</text>
+  <text x="222" y="258" font-size="26" fill="#9aa0ae">ここで詰まっています</text>
+  <line x1="60" y1="292" x2="1140" y2="292" stroke="#9aa0ae" stroke-width="1" opacity="0.3"/>
+  <text x="60" y="362" font-size="26" fill="#9aa0ae">② 頼む</text>
+  <text x="220" y="364" font-size="52" font-weight="bold" fill="#e8eaf2">Could you / give me a hand?</text>
+  <text x="222" y="408" font-size="26" fill="#9aa0ae">手を貸してもらえますか</text>
+  <line x1="60" y1="442" x2="1140" y2="442" stroke="#9aa0ae" stroke-width="1" opacity="0.3"/>
+  <text x="60" y="512" font-size="26" fill="#9aa0ae">③ 募る</text>
+  <text x="220" y="514" font-size="52" font-weight="bold" fill="#e8eaf2">Any ideas?</text>
+  <text x="222" y="558" font-size="26" fill="#9aa0ae">何か案はありますか</text>
+  <line x1="60" y1="596" x2="1140" y2="596" stroke="#9aa0ae" stroke-width="2" opacity="0.6"/>
+  <text x="600" y="640" font-size="26" fill="#9aa0ae" text-anchor="middle">まとめ：伝える → 頼む → 案を募る</text>
+</svg>
