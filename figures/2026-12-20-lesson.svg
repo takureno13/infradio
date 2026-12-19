@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="sans-serif">
+  <rect x="0" y="0" width="1200" height="675" rx="12" fill="#171a26"/>
+
+  <!-- 見出し -->
+  <text x="600" y="64" text-anchor="middle" font-size="42" font-weight="bold" fill="#e8eaf2">Git：テキストは得意、巨大な素材は苦手</text>
+
+  <!-- 左パネル：得意 -->
+  <rect x="40" y="95" width="520" height="340" rx="12" fill="#21253a" stroke="#3a4060" stroke-width="2"/>
+  <text x="300" y="142" text-anchor="middle" font-size="30" font-weight="bold" fill="#ffd028">得意：プログラム＝文章</text>
+
+  <!-- 前の版 -->
+  <rect x="70" y="165" width="130" height="190" rx="6" fill="#2a2f48" stroke="#e8eaf2" stroke-width="3"/>
+  <g stroke="#8a90a8" stroke-width="6" stroke-linecap="round">
+    <line x1="88" y1="195" x2="182" y2="195"/>
+    <line x1="88" y1="225" x2="182" y2="225"/>
+    <line x1="88" y1="255" x2="182" y2="255"/>
+    <line x1="88" y1="285" x2="182" y2="285"/>
+    <line x1="88" y1="315" x2="160" y2="315"/>
+  </g>
+  <text x="135" y="398" text-anchor="middle" font-size="28" fill="#e8eaf2">前の版</text>
+
+  <!-- 矢印 -->
+  <line x1="212" y1="260" x2="258" y2="260" stroke="#e8eaf2" stroke-width="4"/>
+  <polygon points="268,260 254,251 254,269" fill="#e8eaf2"/>
+
+  <!-- 新しい版 -->
+  <rect x="280" y="165" width="130" height="190" rx="6" fill="#2a2f48" stroke="#e8eaf2" stroke-width="3"/>
+  <g stroke="#8a90a8" stroke-width="6" stroke-linecap="round">
+    <line x1="298" y1="195" x2="392" y2="195"/>
+    <line x1="298" y1="225" x2="392" y2="225"/>
+    <line x1="298" y1="285" x2="392" y2="285"/>
+    <line x1="298" y1="315" x2="370" y2="315"/>
+  </g>
+  <rect x="290" y="242" width="110" height="26" rx="4" fill="none" stroke="#ffd028" stroke-width="3"/>
+  <line x1="298" y1="255" x2="392" y2="255" stroke="#ffd028" stroke-width="7" stroke-linecap="round"/>
+  <text x="345" y="398" text-anchor="middle" font-size="28" fill="#e8eaf2">新しい版</text>
+
+  <!-- 差分の吹き出し -->
+  <line x1="400" y1="255" x2="425" y2="255" stroke="#ffd028" stroke-width="3"/>
+  <text x="486" y="245" text-anchor="middle" font-size="28" fill="#ffd028">差分は</text>
+  <text x="486" y="280" text-anchor="middle" font-size="28" fill="#ffd028">この1行</text>
+
+  <!-- 右パネル：不得意 -->
+  <rect x="640" y="95" width="520" height="340" rx="12" fill="#21253a" stroke="#3a4060" stroke-width="2"/>
+  <text x="900" y="142" text-anchor="middle" font-size="30" font-weight="bold" fill="#e5484d">不得意：ゲーム素材</text>
+
+  <!-- 素材の箱（前） -->
+  <rect x="670" y="165" width="160" height="150" rx="8" fill="#2e3450" stroke="#e8eaf2" stroke-width="3"/>
+  <text x="750" y="232" text-anchor="middle" font-size="28" fill="#e8eaf2">画像・3D</text>
+  <text x="750" y="274" text-anchor="middle" font-size="28" fill="#e8eaf2">2GB</text>
+
+  <!-- 矢印 -->
+  <text x="895" y="222" text-anchor="middle" font-size="28" fill="#e8eaf2">少し直す</text>
+  <line x1="842" y1="245" x2="938" y2="245" stroke="#e8eaf2" stroke-width="4"/>
+  <polygon points="950,245 936,236 936,254" fill="#e8eaf2"/>
+
+  <!-- 素材の箱（後：丸ごと） -->
+  <rect x="960" y="165" width="170" height="150" rx="8" fill="#3a2430" stroke="#e5484d" stroke-width="4"/>
+  <text x="1045" y="232" text-anchor="middle" font-size="28" fill="#e8eaf2">丸ごと</text>
+  <text x="1045" y="274" text-anchor="middle" font-size="28" fill="#e8eaf2">新しい版</text>
+
+  <text x="900" y="366" text-anchor="middle" font-size="28" fill="#e8eaf2">バイナリ＝行の差分が取れない</text>
+  <text x="900" y="410" text-anchor="middle" font-size="28" fill="#e5484d">全バージョンが各PCへ→重い</text>
+
+  <!-- 下段：使い分け -->
+  <rect x="40" y="460" width="480" height="180" rx="12" fill="#21253a" stroke="#ffd028" stroke-width="2"/>
+  <text x="280" y="525" text-anchor="middle" font-size="44" font-weight="bold" fill="#ffd028">Git</text>
+  <text x="280" y="577" text-anchor="middle" font-size="28" fill="#e8eaf2">エンジンのコード・ツール</text>
+  <text x="280" y="620" text-anchor="middle" font-size="28" fill="#8a90a8">履歴を手元に・無料</text>
+
+  <text x="600" y="545" text-anchor="middle" font-size="28" font-weight="bold" fill="#e8eaf2">使い分け</text>
+  <line x1="530" y1="565" x2="670" y2="565" stroke="#e8eaf2" stroke-width="3"/>
+  <polygon points="526,565 540,557 540,573" fill="#e8eaf2"/>
+  <polygon points="674,565 660,557 660,573" fill="#e8eaf2"/>
+
+  <rect x="680" y="460" width="480" height="180" rx="12" fill="#21253a" stroke="#ffd028" stroke-width="2"/>
+  <!-- 中央の置き場（サーバー棚） -->
+  <g fill="#2e3450" stroke="#e8eaf2" stroke-width="3">
+    <rect x="705" y="490" width="80" height="34" rx="4"/>
+    <rect x="705" y="533" width="80" height="34" rx="4"/>
+    <rect x="705" y="576" width="80" height="34" rx="4"/>
+  </g>
+  <g fill="#ffd028">
+    <circle cx="770" cy="507" r="4"/>
+    <circle cx="770" cy="550" r="4"/>
+    <circle cx="770" cy="593" r="4"/>
+  </g>
+  <text x="975" y="525" text-anchor="middle" font-size="44" font-weight="bold" fill="#ffd028">Perforce</text>
+  <text x="975" y="577" text-anchor="middle" font-size="28" fill="#e8eaf2">中央の置き場：素材</text>
+  <text x="975" y="620" text-anchor="middle" font-size="28" fill="#8a90a8">Git LFS＝大きい物を別置き</text>
+</svg>

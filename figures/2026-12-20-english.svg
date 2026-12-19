@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="sans-serif">
+  <rect x="0" y="0" width="1200" height="675" rx="12" fill="#171a26"/>
+  <text x="60" y="56" font-size="22" fill="#9aa0ae">いんふらじお｜今日の英語：助けてもらったあとにお礼を伝える</text>
+  <text x="60" y="112" font-size="40" font-weight="bold" fill="#ffd028">助けてもらったあと、お礼を伝えて次につなげる</text>
+  <line x1="60" y1="140" x2="1140" y2="140" stroke="#3a3f52" stroke-width="2"/>
+  <text x="60" y="212" font-size="30" font-weight="bold" fill="#ffd028">1</text>
+  <text x="110" y="212" font-size="50" font-weight="bold" fill="#e8eaf2">Thanks for / your help.</text>
+  <text x="112" y="252" font-size="26" fill="#9aa0ae">助けてくれてありがとう</text>
+  <line x1="110" y1="282" x2="1140" y2="282" stroke="#2a2e3e" stroke-width="1.5"/>
+  <text x="60" y="345" font-size="30" font-weight="bold" fill="#ffd028">2</text>
+  <text x="110" y="345" font-size="50" font-weight="bold" fill="#e8eaf2">That / really helped.</text>
+  <text x="112" y="385" font-size="26" fill="#9aa0ae">本当に助かりました</text>
+  <line x1="110" y1="415" x2="1140" y2="415" stroke="#2a2e3e" stroke-width="1.5"/>
+  <text x="60" y="478" font-size="30" font-weight="bold" fill="#ffd028">3</text>
+  <text x="110" y="478" font-size="50" font-weight="bold" fill="#e8eaf2">I appreciate it.</text>
+  <text x="112" y="518" font-size="26" fill="#9aa0ae">感謝しています<tspan dx="24" font-size="20">※Thanksより少し丁寧、メールでも使える</tspan></text>
+  <line x1="60" y1="565" x2="1140" y2="565" stroke="#3a3f52" stroke-width="2"/>
+  <text x="60" y="620" font-size="24" fill="#9aa0ae">まとめ</text>
+  <text x="160" y="620" font-size="28" fill="#e8eaf2">お礼 → 何が助かったか → 丁寧に感謝</text>
+</svg>
