@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+<rect x="0" y="0" width="1200" height="675" rx="12" fill="#171a26"/>
+<text x="600" y="90" text-anchor="middle" font-family="sans-serif" font-size="44" font-weight="bold" fill="#ffd028">今日の英語：新年の挨拶をする</text>
+<line x1="120" y1="130" x2="1080" y2="130" stroke="#9aa0ae" stroke-width="2"/>
+<text x="600" y="215" text-anchor="middle" font-family="sans-serif" font-size="52" fill="#e8eaf2">Happy New Year!</text>
+<text x="600" y="265" text-anchor="middle" font-family="sans-serif" font-size="28" fill="#9aa0ae">あけましておめでとうございます</text>
+<line x1="120" y1="305" x2="1080" y2="305" stroke="#9aa0ae" stroke-width="2"/>
+<text x="600" y="390" text-anchor="middle" font-family="sans-serif" font-size="52" fill="#e8eaf2">How was your holiday?</text>
+<text x="600" y="440" text-anchor="middle" font-family="sans-serif" font-size="28" fill="#9aa0ae">休暇はどうでしたか</text>
+<line x1="120" y1="480" x2="1080" y2="480" stroke="#9aa0ae" stroke-width="2"/>
+<text x="600" y="565" text-anchor="middle" font-family="sans-serif" font-size="52" fill="#e8eaf2">Let&apos;s get started.</text>
+<text x="600" y="615" text-anchor="middle" font-family="sans-serif" font-size="28" fill="#9aa0ae">さあ、始めましょう</text>
+</svg>

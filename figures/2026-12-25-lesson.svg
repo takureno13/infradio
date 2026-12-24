@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+<rect x="0" y="0" width="1200" height="675" rx="12" fill="#171a26"/>
+<text x="600" y="80" text-anchor="middle" font-family="sans-serif" font-size="44" font-weight="bold" fill="#ffd028">GitHub Enterprise と Perforce の使い分け</text>
+<rect x="60" y="130" width="500" height="380" rx="16" fill="#23273a" stroke="#9aa0ae" stroke-width="2"/>
+<text x="310" y="195" text-anchor="middle" font-family="sans-serif" font-size="40" font-weight="bold" fill="#e8eaf2">GitHub Enterprise</text>
+<text x="310" y="255" text-anchor="middle" font-family="sans-serif" font-size="32" fill="#e8eaf2">文字の原稿の編集室</text>
+<text x="310" y="325" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#9aa0ae">コード中心</text>
+<text x="310" y="380" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#9aa0ae">変更を1行ずつ確認</text>
+<text x="310" y="435" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#9aa0ae">大きなファイルは目印だけ</text>
+<text x="310" y="490" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#ffd028">Git LFS（1ファイル5GBまで）</text>
+<rect x="640" y="130" width="500" height="380" rx="16" fill="#23273a" stroke="#9aa0ae" stroke-width="2"/>
+<text x="890" y="195" text-anchor="middle" font-family="sans-serif" font-size="40" font-weight="bold" fill="#e8eaf2">Perforce</text>
+<text x="890" y="255" text-anchor="middle" font-family="sans-serif" font-size="32" fill="#e8eaf2">大きな荷物の倉庫</text>
+<text x="890" y="325" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#9aa0ae">大きなアセット中心</text>
+<text x="890" y="380" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#9aa0ae">必要なものだけ手元へ</text>
+<text x="890" y="435" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#9aa0ae">ロックで衝突を防ぐ</text>
+<text x="890" y="490" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#ffd028">大勢で毎日出し入れ</text>
+<text x="600" y="595" text-anchor="middle" font-family="sans-serif" font-size="34" fill="#e8eaf2">優劣ではなく、扱うものに合わせた使い分け</text>
+</svg>
