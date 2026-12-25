@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="sans-serif">
+  <rect x="0" y="0" width="1200" height="675" rx="12" ry="12" fill="#171a26"/>
+  <text x="60" y="58" font-size="24" fill="#9aa0ae">今日の英語：優先順位を確認する・順番を相談する</text>
+  <text x="60" y="118" font-size="42" font-weight="bold" fill="#ffd028">作業がたまっていて、どれから手をつけるか確認する</text>
+  <line x1="60" y1="148" x2="1140" y2="148" stroke="#3a3f55" stroke-width="2"/>
+  <text x="60" y="218" font-size="30" font-weight="bold" fill="#ffd028">1</text>
+  <text x="105" y="218" font-size="48" font-weight="bold" fill="#e8eaf2">Which one / should I do first?</text>
+  <text x="107" y="256" font-size="26" fill="#9aa0ae">どれを先にやればいいですか</text>
+  <text x="60" y="336" font-size="30" font-weight="bold" fill="#ffd028">2</text>
+  <text x="105" y="336" font-size="48" font-weight="bold" fill="#e8eaf2">Let's prioritize / the network issue.</text>
+  <text x="107" y="374" font-size="26" fill="#9aa0ae">ネットワークの問題を優先しましょう</text>
+  <text x="60" y="454" font-size="30" font-weight="bold" fill="#ffd028">3</text>
+  <text x="105" y="454" font-size="48" font-weight="bold" fill="#e8eaf2">This one / is more urgent.</text>
+  <text x="107" y="492" font-size="26" fill="#9aa0ae">こちらのほうが急ぎです</text>
+  <line x1="60" y1="532" x2="1140" y2="532" stroke="#3a3f55" stroke-width="2"/>
+  <text x="60" y="578" font-size="22" fill="#9aa0ae">順番を聞く</text>
+  <text x="60" y="618" font-size="30" fill="#e8eaf2">which one … first</text>
+  <line x1="420" y1="558" x2="420" y2="628" stroke="#3a3f55" stroke-width="2"/>
+  <text x="450" y="578" font-size="22" fill="#9aa0ae">優先を提案</text>
+  <text x="450" y="618" font-size="30" fill="#e8eaf2">prioritize</text>
+  <line x1="780" y1="558" x2="780" y2="628" stroke="#3a3f55" stroke-width="2"/>
+  <text x="810" y="578" font-size="22" fill="#9aa0ae">急ぎを伝える</text>
+  <text x="810" y="618" font-size="30" fill="#e8eaf2">more urgent</text>
+</svg>

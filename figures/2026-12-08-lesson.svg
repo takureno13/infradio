@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="sans-serif">
+  <rect x="0" y="0" width="1200" height="675" rx="12" fill="#171a26"/>
+
+  <!-- タイトル -->
+  <text x="600" y="68" text-anchor="middle" font-size="44" font-weight="bold" fill="#e8eaf2">データの置き方は3種類</text>
+
+  <!-- ① 引き出し：ブロック -->
+  <rect x="40" y="100" width="360" height="470" rx="14" fill="#20243a" stroke="#3a3f58" stroke-width="2"/>
+  <text x="220" y="152" text-anchor="middle" font-size="40" font-weight="bold" fill="#e8eaf2">① 引き出し</text>
+  <text x="220" y="192" text-anchor="middle" font-size="28" font-weight="bold" fill="#ffd028">ブロックストレージ</text>
+  <rect x="91" y="215" width="258" height="192" rx="6" fill="none" stroke="#e8eaf2" stroke-width="3"/>
+  <g stroke="#e8eaf2" stroke-width="2" fill="none">
+    <rect x="103" y="225" width="70" height="52" rx="4"/>
+    <rect x="185" y="225" width="70" height="52" rx="4"/>
+    <rect x="267" y="225" width="70" height="52" rx="4"/>
+    <rect x="103" y="285" width="70" height="52" rx="4"/>
+    <rect x="267" y="285" width="70" height="52" rx="4"/>
+    <rect x="103" y="345" width="70" height="52" rx="4"/>
+    <rect x="185" y="345" width="70" height="52" rx="4"/>
+    <rect x="267" y="345" width="70" height="52" rx="4"/>
+  </g>
+  <rect x="185" y="285" width="70" height="52" rx="4" fill="#ffd028"/>
+  <g font-size="28" text-anchor="middle" fill="#e8eaf2">
+    <text x="138" y="261">1</text><text x="220" y="261">2</text><text x="302" y="261">3</text>
+    <text x="138" y="321">4</text><text x="220" y="321" fill="#171a26" font-weight="bold">5</text><text x="302" y="321">6</text>
+    <text x="138" y="381">7</text><text x="220" y="381">8</text><text x="302" y="381">9</text>
+  </g>
+  <text x="220" y="455" text-anchor="middle" font-size="28" fill="#e8eaf2">番号で直接出し入れ</text>
+  <text x="220" y="497" text-anchor="middle" font-size="32" font-weight="bold" fill="#ffd028">→ 速い</text>
+  <line x1="70" y1="515" x2="370" y2="515" stroke="#3a3f58" stroke-width="2"/>
+  <text x="220" y="553" text-anchor="middle" font-size="28" fill="#e8eaf2">向き：仮想マシン・DB</text>
+
+  <!-- ② 書類棚：ファイル -->
+  <rect x="420" y="100" width="360" height="470" rx="14" fill="#20243a" stroke="#3a3f58" stroke-width="2"/>
+  <text x="600" y="152" text-anchor="middle" font-size="40" font-weight="bold" fill="#e8eaf2">② 書類棚</text>
+  <text x="600" y="192" text-anchor="middle" font-size="28" font-weight="bold" fill="#ffd028">ファイルストレージ</text>
+  <!-- 階層の線 -->
+  <g stroke="#e8eaf2" stroke-width="3" fill="none">
+    <line x1="600" y1="272" x2="600" y2="290"/>
+    <line x1="520" y1="290" x2="680" y2="290"/>
+    <line x1="520" y1="290" x2="520" y2="306"/>
+    <line x1="680" y1="290" x2="680" y2="306"/>
+    <line x1="520" y1="350" x2="520" y2="362"/>
+    <line x1="680" y1="350" x2="680" y2="362"/>
+    <line x1="495" y1="362" x2="545" y2="362"/>
+    <line x1="655" y1="362" x2="705" y2="362"/>
+    <line x1="495" y1="362" x2="495" y2="368"/>
+    <line x1="545" y1="362" x2="545" y2="368"/>
+    <line x1="655" y1="362" x2="655" y2="368"/>
+    <line x1="705" y1="362" x2="705" y2="368"/>
+  </g>
+  <!-- フォルダ -->
+  <g fill="#ffd028" stroke="none">
+    <rect x="535" y="212" width="40" height="12" rx="3"/>
+    <rect x="535" y="220" width="130" height="52" rx="5"/>
+    <rect x="470" y="300" width="34" height="10" rx="3" opacity="0.75"/>
+    <rect x="470" y="306" width="100" height="44" rx="5" opacity="0.75"/>
+    <rect x="630" y="300" width="34" height="10" rx="3" opacity="0.75"/>
+    <rect x="630" y="306" width="100" height="44" rx="5" opacity="0.75"/>
+  </g>
+  <text x="600" y="257" text-anchor="middle" font-size="28" font-weight="bold" fill="#171a26">共有</text>
+  <!-- ファイル -->
+  <g fill="none" stroke="#e8eaf2" stroke-width="2.5">
+    <path d="M480,368 h22 l8,8 v30 h-30 z"/>
+    <path d="M530,368 h22 l8,8 v30 h-30 z"/>
+    <path d="M640,368 h22 l8,8 v30 h-30 z"/>
+    <path d="M690,368 h22 l8,8 v30 h-30 z"/>
+  </g>
+  <text x="600" y="455" text-anchor="middle" font-size="28" fill="#e8eaf2">フォルダの階層で整理</text>
+  <text x="600" y="497" text-anchor="middle" font-size="32" font-weight="bold" fill="#ffd028">→ 分かりやすい</text>
+  <line x1="450" y1="515" x2="750" y2="515" stroke="#3a3f58" stroke-width="2"/>
+  <text x="600" y="553" text-anchor="middle" font-size="28" fill="#e8eaf2">向き：みんなで共有</text>
+
+  <!-- ③ 倉庫：オブジェクト -->
+  <rect x="800" y="100" width="360" height="470" rx="14" fill="#20243a" stroke="#3a3f58" stroke-width="2"/>
+  <text x="980" y="152" text-anchor="middle" font-size="40" font-weight="bold" fill="#e8eaf2">③ 倉庫</text>
+  <text x="980" y="192" text-anchor="middle" font-size="28" font-weight="bold" fill="#ffd028">オブジェクトストレージ</text>
+  <polygon points="830,272 980,212 1130,272" fill="none" stroke="#e8eaf2" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="845" y="272" width="270" height="135" fill="none" stroke="#e8eaf2" stroke-width="3"/>
+  <g fill="#8a6a45" stroke="#e8eaf2" stroke-width="2">
+    <rect x="860" y="355" width="50" height="50"/>
+    <rect x="922" y="355" width="50" height="50"/>
+    <rect x="984" y="355" width="50" height="50"/>
+    <rect x="1046" y="355" width="50" height="50"/>
+  </g>
+  <!-- 荷札 -->
+  <g stroke="#ffd028" stroke-width="2">
+    <line x1="900" y1="355" x2="906" y2="336"/>
+    <line x1="962" y1="355" x2="968" y2="336"/>
+    <line x1="1024" y1="355" x2="1030" y2="336"/>
+    <line x1="1086" y1="355" x2="1092" y2="336"/>
+  </g>
+  <g fill="#ffd028">
+    <rect x="892" y="318" width="28" height="18" rx="3"/>
+    <rect x="954" y="318" width="28" height="18" rx="3"/>
+    <rect x="1016" y="318" width="28" height="18" rx="3"/>
+    <rect x="1078" y="318" width="28" height="18" rx="3"/>
+  </g>
+  <line x1="845" y1="406" x2="1115" y2="406" stroke="#e8eaf2" stroke-width="4"/>
+  <text x="980" y="455" text-anchor="middle" font-size="28" fill="#e8eaf2">データ＋荷札 → IDで探す</text>
+  <text x="980" y="497" text-anchor="middle" font-size="32" font-weight="bold" fill="#ffd028">→ たくさん置ける</text>
+  <line x1="830" y1="515" x2="1130" y2="515" stroke="#3a3f58" stroke-width="2"/>
+  <text x="980" y="553" text-anchor="middle" font-size="28" fill="#e8eaf2">向き：大量データの保存</text>
+
+  <!-- 共通の守り -->
+  <rect x="40" y="590" width="1120" height="62" rx="10" fill="none" stroke="#e5484d" stroke-width="2.5"/>
+  <path d="M78,603 l20,8 v14 c0,10 -8,17 -20,21 c-12,-4 -20,-11 -20,-21 v-14 z" fill="#e5484d"/>
+  <text x="620" y="632" text-anchor="middle" font-size="30" fill="#e8eaf2">3つとも複製・暗号化で守れる　違いは「<tspan fill="#ffd028" font-weight="bold">向き不向き</tspan>」</text>
+</svg>

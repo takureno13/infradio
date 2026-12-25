@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="sans-serif">
+  <rect x="0" y="0" width="1200" height="675" rx="12" fill="#171a26"/>
+
+  <!-- Title -->
+  <text x="600" y="72" text-anchor="middle" font-size="44" font-weight="bold" fill="#e8eaf2">バージョン管理（版管理）とは</text>
+
+  <!-- Left: pile of copies -->
+  <rect x="40" y="110" width="380" height="360" rx="10" fill="#1f2333" stroke="#3a4060" stroke-width="2"/>
+  <text x="230" y="158" text-anchor="middle" font-size="32" font-weight="bold" fill="#e8eaf2">コピーの山</text>
+  <rect x="70" y="185" width="310" height="62" rx="6" fill="#2a2f45" stroke="#e8eaf2" stroke-width="2"/>
+  <text x="90" y="226" font-size="28" fill="#e8eaf2">企画書_1218</text>
+  <rect x="85" y="257" width="310" height="62" rx="6" fill="#2a2f45" stroke="#e8eaf2" stroke-width="2"/>
+  <text x="105" y="298" font-size="28" fill="#e8eaf2">企画書_1219_修正版</text>
+  <rect x="100" y="329" width="290" height="62" rx="6" fill="#2a2f45" stroke="#e8eaf2" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="245" y="370" text-anchor="middle" font-size="28" fill="#e8eaf2">……</text>
+  <text x="230" y="440" text-anchor="middle" font-size="28" font-weight="bold" fill="#e5484d">最新は？ 誰が？ 戻せる？</text>
+
+  <!-- Middle arrow -->
+  <polygon points="436,272 496,272 496,250 530,290 496,330 496,308 436,308" fill="#ffd028"/>
+
+  <!-- Right: storage + record book -->
+  <rect x="545" y="110" width="615" height="360" rx="10" fill="#1f2333" stroke="#ffd028" stroke-width="2"/>
+  <text x="852" y="158" text-anchor="middle" font-size="32" font-weight="bold" fill="#ffd028">置き場＋記録帳</text>
+
+  <!-- Versions -->
+  <rect x="577" y="185" width="150" height="72" rx="8" fill="#2a2f45" stroke="#e8eaf2" stroke-width="2"/>
+  <text x="652" y="232" text-anchor="middle" font-size="32" font-weight="bold" fill="#e8eaf2">版1</text>
+  <rect x="777" y="185" width="150" height="72" rx="8" fill="#2a2f45" stroke="#e8eaf2" stroke-width="2"/>
+  <text x="852" y="232" text-anchor="middle" font-size="32" font-weight="bold" fill="#e8eaf2">版2</text>
+  <rect x="977" y="185" width="150" height="72" rx="8" fill="#2a2f45" stroke="#ffd028" stroke-width="3"/>
+  <text x="1052" y="232" text-anchor="middle" font-size="32" font-weight="bold" fill="#ffd028">版3</text>
+  <line x1="729" y1="221" x2="762" y2="221" stroke="#e8eaf2" stroke-width="3"/>
+  <polygon points="762,212 775,221 762,230" fill="#e8eaf2"/>
+  <line x1="929" y1="221" x2="962" y2="221" stroke="#e8eaf2" stroke-width="3"/>
+  <polygon points="962,212 975,221 962,230" fill="#e8eaf2"/>
+
+  <!-- Record cards -->
+  <g font-size="28" fill="#e8eaf2" text-anchor="middle">
+    <line x1="652" y1="257" x2="652" y2="277" stroke="#3a4060" stroke-width="2"/>
+    <rect x="577" y="277" width="150" height="122" rx="6" fill="#262b3f" stroke="#3a4060" stroke-width="2"/>
+    <text x="652" y="314">佐藤</text>
+    <text x="652" y="350">12/17</text>
+    <text x="652" y="386">新規作成</text>
+
+    <line x1="852" y1="257" x2="852" y2="277" stroke="#3a4060" stroke-width="2"/>
+    <rect x="777" y="277" width="150" height="122" rx="6" fill="#262b3f" stroke="#3a4060" stroke-width="2"/>
+    <text x="852" y="314">田中</text>
+    <text x="852" y="350">12/18</text>
+    <text x="852" y="386">色を修正</text>
+
+    <line x1="1052" y1="257" x2="1052" y2="277" stroke="#3a4060" stroke-width="2"/>
+    <rect x="977" y="277" width="150" height="122" rx="6" fill="#262b3f" stroke="#3a4060" stroke-width="2"/>
+    <text x="1052" y="314">鈴木</text>
+    <text x="1052" y="350">12/19</text>
+    <text x="1052" y="386">バグ修正</text>
+  </g>
+  <text x="852" y="444" text-anchor="middle" font-size="28" fill="#e8eaf2">各版に <tspan fill="#ffd028" font-weight="bold">誰が・いつ・なぜ</tspan> を記録</text>
+
+  <!-- What you can do -->
+  <g font-size="28" fill="#e8eaf2" text-anchor="middle" font-weight="bold">
+    <rect x="40" y="500" width="250" height="110" rx="10" fill="#1f2333" stroke="#3a4060" stroke-width="2"/>
+    <text x="165" y="565">過去に戻す</text>
+    <rect x="305" y="500" width="270" height="110" rx="10" fill="#1f2333" stroke="#3a4060" stroke-width="2"/>
+    <text x="440" y="565">ぶつかりに気づく</text>
+    <rect x="590" y="500" width="270" height="110" rx="10" fill="#1f2333" stroke="#3a4060" stroke-width="2"/>
+    <text x="725" y="565">原因をさかのぼる</text>
+  </g>
+
+  <!-- Tool -->
+  <rect x="880" y="500" width="280" height="110" rx="10" fill="#262b3f" stroke="#ffd028" stroke-width="3"/>
+  <text x="1020" y="543" text-anchor="middle" font-size="28" fill="#e8eaf2">そのための道具</text>
+  <text x="1020" y="590" text-anchor="middle" font-size="40" font-weight="bold" fill="#ffd028">Perforce</text>
+
+  <!-- Next -->
+  <text x="1160" y="652" text-anchor="end" font-size="28" fill="#9aa0b8">次回：Gitの得意・不得意</text>
+</svg>

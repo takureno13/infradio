@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="sans-serif">
+  <rect x="0" y="0" width="1200" height="675" rx="12" ry="12" fill="#171a26"/>
+  <text x="70" y="56" font-size="22" fill="#9aa0ae">いんふらじお｜今日の英語：会議の締めと次アクションの確認</text>
+  <text x="70" y="112" font-size="42" font-weight="bold" fill="#ffd028">会議の終わり：担当と期限を決める</text>
+  <line x1="70" y1="138" x2="1130" y2="138" stroke="#3a3f55" stroke-width="2"/>
+  <text x="70" y="212" font-size="24" font-weight="bold" fill="#ffd028">まとめ</text>
+  <text x="190" y="214" font-size="50" font-weight="bold" fill="#e8eaf2">So, what are / the next steps?</text>
+  <text x="190" y="256" font-size="26" fill="#9aa0ae">では、次のステップは何ですか</text>
+  <line x1="70" y1="290" x2="1130" y2="290" stroke="#2c3044" stroke-width="1.5"/>
+  <text x="70" y="358" font-size="24" font-weight="bold" fill="#ffd028">担当</text>
+  <text x="190" y="360" font-size="50" font-weight="bold" fill="#e8eaf2">I'll take care of / that.</text>
+  <text x="190" y="402" font-size="26" fill="#9aa0ae">それは私が引き受けます</text>
+  <line x1="70" y1="436" x2="1130" y2="436" stroke="#2c3044" stroke-width="1.5"/>
+  <text x="70" y="504" font-size="24" font-weight="bold" fill="#ffd028">期限</text>
+  <text x="190" y="506" font-size="50" font-weight="bold" fill="#e8eaf2">Let's decide / by Friday.</text>
+  <text x="190" y="548" font-size="26" fill="#9aa0ae">金曜日までに決めましょう　※ by＝〜までに（期限）／ on＝その日に</text>
+  <line x1="70" y1="588" x2="1130" y2="588" stroke="#3a3f55" stroke-width="2"/>
+  <text x="600" y="635" font-size="26" fill="#9aa0ae" text-anchor="middle">まとめ → 担当 → 期限 で「誰が・何を・いつまでに」がそろう</text>
+</svg>

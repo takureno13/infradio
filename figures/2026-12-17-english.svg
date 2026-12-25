@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="sans-serif">
+  <rect x="0" y="0" width="1200" height="675" rx="12" ry="12" fill="#171a26"/>
+  <text x="60" y="52" font-size="22" fill="#9aa0ae">いんふらじお ｜ 今日の英語：聞き返しと理解の確認</text>
+  <text x="60" y="108" font-size="40" font-weight="bold" fill="#ffd028">場面：オンライン会議で聞き取れない／理解を確かめたい</text>
+  <line x1="60" y1="138" x2="1140" y2="138" stroke="#ffd028" stroke-width="2" opacity="0.6"/>
+  <text x="60" y="212" font-size="34" font-weight="bold" fill="#ffd028">1</text>
+  <text x="110" y="212" font-size="48" font-weight="bold" fill="#e8eaf2">Sorry, / I didn't catch that.</text>
+  <text x="110" y="256" font-size="26" fill="#9aa0ae">すみません、聞き取れませんでした　（catch＝聞き取って理解する）</text>
+  <line x1="60" y1="290" x2="1140" y2="290" stroke="#3a3f52" stroke-width="2"/>
+  <text x="60" y="350" font-size="34" font-weight="bold" fill="#ffd028">2</text>
+  <text x="110" y="350" font-size="48" font-weight="bold" fill="#e8eaf2">Could you / say that again?</text>
+  <text x="110" y="394" font-size="26" fill="#9aa0ae">もう一度言っていただけますか　（＋ slowly で「ゆっくり」）</text>
+  <line x1="60" y1="428" x2="1140" y2="428" stroke="#3a3f52" stroke-width="2"/>
+  <text x="60" y="488" font-size="34" font-weight="bold" fill="#ffd028">3</text>
+  <text x="110" y="488" font-size="48" font-weight="bold" fill="#e8eaf2">Let me make sure / I understand.</text>
+  <text x="110" y="532" font-size="26" fill="#9aa0ae">理解が合っているか確認させてください　（make sure＝確かめる）</text>
+  <line x1="60" y1="572" x2="1140" y2="572" stroke="#ffd028" stroke-width="2" opacity="0.6"/>
+  <text x="600" y="628" font-size="28" fill="#e8eaf2" text-anchor="middle">聞き返す（1・2）→ 確認する（3）、の2段構え</text>
+</svg>

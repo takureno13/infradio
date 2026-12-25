@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="sans-serif">
+  <rect x="0" y="0" width="1200" height="675" rx="12" ry="12" fill="#171a26"/>
+  <text x="60" y="58" font-size="24" fill="#9aa0ae">いんふらじお｜今日の英語：問い合わせを受けたときの対応</text>
+  <text x="60" y="118" font-size="42" font-weight="bold" fill="#ffd028">場面：サポート窓口で問い合わせを受けたとき</text>
+  <line x1="60" y1="142" x2="1140" y2="142" stroke="#3a3f52" stroke-width="2"/>
+  <text x="60" y="210" font-size="30" font-weight="bold" fill="#ffd028">①</text>
+  <text x="110" y="212" font-size="46" font-weight="bold" fill="#e8eaf2">Thank you / for contacting us.</text>
+  <text x="112" y="252" font-size="26" fill="#9aa0ae">お問い合わせいただき、ありがとうございます</text>
+  <line x1="110" y1="282" x2="1140" y2="282" stroke="#2a2e3e" stroke-width="1.5"/>
+  <text x="60" y="335" font-size="30" font-weight="bold" fill="#ffd028">②</text>
+  <text x="110" y="337" font-size="46" font-weight="bold" fill="#e8eaf2">We are looking into / the issue.</text>
+  <text x="112" y="377" font-size="26" fill="#9aa0ae">問題を確認しております</text>
+  <line x1="110" y1="407" x2="1140" y2="407" stroke="#2a2e3e" stroke-width="1.5"/>
+  <text x="60" y="460" font-size="30" font-weight="bold" fill="#ffd028">③</text>
+  <text x="110" y="462" font-size="46" font-weight="bold" fill="#e8eaf2">We will get back to you / by tomorrow.</text>
+  <text x="112" y="502" font-size="26" fill="#9aa0ae">明日までにご連絡いたします</text>
+  <line x1="60" y1="545" x2="1140" y2="545" stroke="#3a3f52" stroke-width="2"/>
+  <text x="60" y="600" font-size="24" fill="#9aa0ae">look into＝調べる・確認する　issue＝問題　get back to you＝連絡を返す　by tomorrow＝明日までに</text>
+  <text x="60" y="645" font-size="30" font-weight="bold" fill="#ffd028">まとめ：お礼 → 調査中 → 連絡の期限</text>
+</svg>
